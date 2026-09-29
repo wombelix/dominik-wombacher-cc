@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-06-14
+:modified: 2026-09-06
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -15,8 +15,6 @@ Resume: Dominik Wombacher
 :status: published
 
 `Download my Resume as PDF <https://dominik.wombacher.cc/pdf/resume.pdf>`_.
-You're a Recruiter? Please check out my `Recruiters FAQ <{filename}/pages/recruiters_faq_en.rst>`_
-first.
 
 ----
 

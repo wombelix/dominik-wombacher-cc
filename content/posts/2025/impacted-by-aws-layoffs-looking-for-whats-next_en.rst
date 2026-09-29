@@ -6,7 +6,7 @@ Impacted by AWS Layoffs - Looking for What's Next
 ##################################################
 
 :date: 2025-07-25
-:modified: 2025-07-25
+:modified: 2026-09-26
 :tags: Career, AWS, OpenSource, Engineering, Job
 :description: Impacted by AWS layoffs after almost 3 years as Senior Partner Solutions Architect
 :category: Personal
@@ -33,8 +33,7 @@ build the solution, automate the process, and share the results with
 the community.
 
 For details about what I'm looking for and my background, check my
-`resume <{filename}/pages/resume_en.rst>`__ and
-`recruiters FAQ <{filename}/pages/recruiters_faq_en.rst>`__.
+`resume <{filename}/pages/resume_en.rst>`__.
 You can also find more information in my
 `LinkedIn post <https://www.linkedin.com/posts/dominik-wombacher_opentowork-softwareengineering-aws-activity-7354542132000346114-ktSL>`__.
 
