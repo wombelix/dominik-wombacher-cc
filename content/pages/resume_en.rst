@@ -215,7 +215,7 @@ Extract of virtual and in-person public speaking engagements.
 
 **Public Speaking (Virtual)**
 
-- `SUSECON Digital 23 - SUSE ALP prototype on AWS <https://dominik.wombacher.cc/posts/susecon-2023-recordings-public-available-on-youtube.html>`_
+- `SUSECON Digital 23 - SUSE ALP prototype on AWS <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
 
 - NeuVector on AWS Webinar (`Recording <https://more.suse.com/rs/937-DCH-261/images/Best%20Practices%20for%20Securing%20Container%20Workloads%20with%20NeuVector%20on%20AWS%20EMEA%20Recording.mp4>`_, `Slides <https://more.suse.com/rs/937-DCH-261/images/SUSE%20Best%20Practices%20for%20Cloud%20Native%20Security%20on%20AWS%20EMEA%20Slides.pdf>`_)
 
@@ -227,11 +227,11 @@ Extract of virtual and in-person public speaking engagements.
 
 - Kubecon Europe 2023, Amsterdam Netherlands - Rancher by SUSE booth - Rancher on Amazon EKS
 
-- `SUSECON 23, Munich Germany - Rancher integration with AWS services <https://dominik.wombacher.cc/posts/susecon-2023-recordings-public-available-on-youtube.html>`_
+- `SUSECON 23, Munich Germany - Rancher integration with AWS services <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
 
-- `openSUSE Conference 2023, Nuremberg Germany - openSUSE ALP prototype on AWS <https://dominik.wombacher.cc/posts/recordings-of-my-sessions-at-opensuse-conference-2023-are-online.html>`_
+- `openSUSE Conference 2023, Nuremberg Germany - openSUSE ALP prototype on AWS <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
 
-- `openSUSE Conference 2023, Nuremberg Germany - Rancher integration with AWS services <https://dominik.wombacher.cc/posts/recordings-of-my-sessions-at-opensuse-conference-2023-are-online.html>`_
+- `openSUSE Conference 2023, Nuremberg Germany - Rancher integration with AWS services <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
 
 - Red Hat Summit Connect 2023, Utrecht Netherlands - Red Hat Openshift Service on AWS
 
@@ -239,9 +239,9 @@ Extract of virtual and in-person public speaking engagements.
 
 - `openSUSE Community Summit, Berlin Germany - Pagure CI integration with AWS CodePipeline <https://events.opensuse.org/conferences/CSBerlin/program/proposals/4608>`_
 
-- `openSUSE Conference 2024, Nuremberg Germany - NeuVector Integration into AWS CodePipeline <https://dominik.wombacher.cc/posts/recordings-of-my-sessions-at-opensuse-conference-2024-are-online.html>`_
+- `openSUSE Conference 2024, Nuremberg Germany - NeuVector Integration into AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
 
-- `openSUSE Conference 2024, Nuremberg Germany - Pagure CI integration with AWS CodePipeline <https://dominik.wombacher.cc/posts/recordings-of-my-sessions-at-opensuse-conference-2024-are-online.html>`_
+- `openSUSE Conference 2024, Nuremberg Germany - Pagure CI integration with AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
 
 **Blogs**
 
