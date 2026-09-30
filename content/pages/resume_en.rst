@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-09-06
+:modified: 2026-09-30
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -154,7 +154,9 @@ Career Overview
 
   - **Sr. Partner Solutions Architect (SA III, L6)** | Amazon Web Services (AWS) | *Oct 2022 - Oct 2025*
 
-  - **Principal Engineer & Head of Infrastructure Operations (L4)** | NTT | *Aug 2016 - Sep 2022*
+  - **Principal Engineer & Head of Infrastructure Operations** | NTT | *Aug 2020 - Sep 2022*
+
+  - **Lead Engineer Operations** | NTT | *Mar 2019 - Jul 2020*
 
   - **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
 
@@ -278,8 +280,8 @@ Job History (Details)
     reliability and maintainability
   - Improve project management, task tracking, and documentation practices
     to strengthen team operations and build the foundation for scaling the team
-  - Mentor engineers across teams and contribute to engineering culture,
-    open source, and inner sourcing practices
+  - Mentor engineers across teams and contribute to engineering culture
+    and inner sourcing practices
 
   | Technologies, Products, Tools (Extract):
 
@@ -353,19 +355,19 @@ Job History (Details)
 
 **August 2020 - September 2022**
 
-  | Position: Principal Engineer & Head of Infrastructure Operations (L4) | Permanent
+  | Position: Principal Engineer & Head of Infrastructure Operations | Permanent
   | Company: NTT Germany AG & Co. KG | Remote
   | Business Unit: MAN
   | Sector: Network & IT Services
   |
   | Highlights:
 
-  - Led engineering team with dotted-line responsibility across Germany and Czech Republic
+  - Managed engineering and operations team in Germany and Czech Republic
   - Built automation solutions in Python, Ansible, and Java for provisioning and reporting
   - Drove engineering culture shift toward automation and mentored engineers on best practices
   - Collaborated with global delivery units on process optimization and standardization
   - Drove cost optimization initiatives and infrastructure budget planning
-  - Managed datacenter infrastructure and served as escalation contact for critical incidents
+  - Owned datacenter infrastructure and served as escalation contact for critical incidents
 
   | Technologies, Products, Tools:
 
@@ -385,7 +387,7 @@ Job History (Details)
 
 **March 2019 - July 2020**
 
-  | Position: Lead Engineer Operations (L3) | Permanent
+  | Position: Lead Engineer Operations | Permanent
   | Company: NTT Germany AG & Co. KG (formerly Dimension Data) | Bad Homburg, Hybrid
   | Business Unit: MAN
   | Sector: Network & IT Services
@@ -412,7 +414,7 @@ Job History (Details)
 
 ----
 
-**Januar 2007 - March 2019**
+**January 2007 - March 2019**
 
   | Position: Self-Employed / Company owner / Freelancer
   | Company: various
@@ -495,7 +497,7 @@ Project History
 
 **August 2016 - February 2019**
 
-  | Position: Service Delivery Support Engineer (L2) | Freelancer
+  | Position: Sr. Service Delivery Support Engineer | Freelancer
   | Company: Dimension Data Germany AG & Co. KG | Bad Homburg
   | Business Unit: MAN
   | Sector: Network & IT Services
@@ -653,10 +655,10 @@ Certifications
           <{filename}/posts/certifications/netapp-certified-technology-associate_en.rst>`_
 :10/2020: `SAP Certified Technology Associate - System Administration (SAP Max DB)
           <{filename}/posts/certifications/sap-certified-technology-associate-system-administration-sap-max-db-with-sap-netweaver-7-5_en.rst>`_
-:02/2020: `Understanding of Cisco Network Devices - Level 200
-          <{filename}/posts/certifications/understanding-of-cisco-network-devices_en.rst>`_
 :05/2020: `SUSE Certified Engineer (SCE) in Enterprise Linux 12
           <{filename}/posts/certifications/suse-certified-engineer-sce-in-enterprise-linux-12_en.rst>`_
+:02/2020: `Understanding of Cisco Network Devices - Level 200
+          <{filename}/posts/certifications/understanding-of-cisco-network-devices_en.rst>`_
 :11/2019: `SAP Certified Technology Associate - System Administration (SAP HANA)
           <{filename}/posts/certifications/sap-certified-technology-associate-system-administration-sap-hana-with-sap-netweaver-7-5_en.rst>`_
 :10/2019: `SAP Certified Technology Associate - OS/DB Migration for SAP NetWeaver 7.52
@@ -665,12 +667,12 @@ Certifications
           <{filename}/posts/certifications/linux-professional-institute-lpic-1_en.rst>`_
 :08/2019: `Cisco Certified Network Associate Routing and Switching (CCNA)
           <{filename}/posts/certifications/cisco-certified-network-associate-routing-and-switching-ccna-routing-and-switching_en.rst>`_
+:08/2019: `SUSE Certified Administrator (SCA) in Enterprise Linux 12
+          <{filename}/posts/certifications/suse-certified-administrator-sca-in-enterprise-linux-12_en.rst>`_
 :06/2019: `Cisco Certified Entry Networking Technician (CCENT)
           <{filename}/posts/certifications/cisco-certified-ccna_en.rst>`_
 :06/2019: `ITIL Foundation v4 Certificate in IT Service Management
           <{filename}/posts/certifications/itil-v4-foundation-certificate-in-it-service-management_en.rst>`_
-:08/2019: `SUSE Certified Administrator (SCA) in Enterprise Linux 12
-          <{filename}/posts/certifications/suse-certified-administrator-sca-in-enterprise-linux-12_en.rst>`_
 :02/2019: `VMware vSphere 6.5 Foundations
           <{filename}/posts/certifications/vmware-vsphere-6-5-foundations_en.rst>`_
 :01/2019: `CyberArk Certified Trustee - Level 1
