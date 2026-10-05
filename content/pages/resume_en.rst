@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-09-30
+:modified: 2026-10-05
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -58,8 +58,8 @@ for 3 years, fixing critical CVEs and shipping releases. I've built
 **over 70 technical certifications** including **3x Kubernetes**
 (CKA, CKAD, CKS), **7x AWS** (e.g. Solutions Architect Professional),
 **18x SUSE**, **5x Red Hat** (e.g. RHCE), and **2x Azure**. I've shared
-knowledge at KubeCon, SUSECON, and via blog posts, and I mentor engineers
-across teams on architecture and best practices.
+knowledge at Partner Events like SUSECON or Red Hat Summit connect, via blog posts
+and I mentor engineers across teams on architecture and best practices.
 
 .. raw:: pdf
 
