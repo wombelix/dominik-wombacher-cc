@@ -306,14 +306,11 @@ Job History (Details)
   |
   | Highlights:
 
-  - Collaborated with MSP partners on a reference architecture for high-availability Rancher
-    deployments on IONOS Cloud, automated with OpenTofu/Terraform
+  - Designed a reference architecture for high-availability Rancher on IONOS Cloud,
+    automated with OpenTofu/Terraform and published on the SUSE blog
   - Worked with DACH region customers and partners as part of account teams
-  - Provided product feedback to engineering teams based on customer and partner interactions
   - Developed VM Import UI feature for Harvester using TypeScript/Vue.js and contributed
     it upstream to harvester-ui-extension project
-  - Published technical blog on SUSE website covering reference architecture, manual setup,
-    and automated IaC approach for Rancher on IONOS Cloud
 
   | Technologies, Products, Tools (Extract):
 
@@ -344,7 +341,7 @@ Job History (Details)
   - Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service, packaged as
     Helm chart and released as open source
   - Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
-  - Delivered technical presentations at KubeCon, SUSECON, and Red Hat Summit
+  - Spoke at KubeCon, SUSECON, openSUSE Conference and Red Hat Summit Connect
 
   | Technologies, Products, Tools (Extract):
 
