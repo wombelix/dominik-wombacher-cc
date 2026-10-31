@@ -83,7 +83,7 @@ Key Skills
      - GitLab CI/CD
      - EKS / K3s / RKE2
    * - Ruby / Ruby on Rails
-     - ArgoCD
+     - Flux
      - OpenShift
    * - Bash / Shell
      - AWS CodePipeline
@@ -268,26 +268,24 @@ Job History (Details)
   |
   | Highlights:
 
-  - Develop and maintain internal tooling and services in Go, Ruby on Rails,
-    and Ansible for fleet management, hardware integration, and operational
-    automation
-  - Contribute to automating the full lifecycle of host systems and Ceph
-    clusters, covering initial hardware integration, firmware and BIOS updates
-    at scale, upgrades, and retirement
-  - Investigate and resolve complex infrastructure issues as part of 3rd-line
-    support and on-call rotation
-  - Analyze and improve existing tooling, pipelines, and services to increase
-    reliability and maintainability
-  - Improve project management, task tracking, and documentation practices
-    to strengthen team operations and build the foundation for scaling the team
-  - Mentor engineers across teams and contribute to engineering culture
-    and inner sourcing practices
+  - Lead the modernization of a large legacy Ruby on Rails management application
+    end to end: project plan, epics, reverse engineering and most of the code
+  - Removed unused features and code paths, upgraded dependencies, restored
+    CI/CD pipelines and image builds, and set up Flux deployments on Kubernetes
+  - Designed exclusive event claiming for the incident automation, enabling
+    deterministic remediation such as automatic host evacuation on hardware faults
+  - Researched credential-less BMC vendor and model detection and proposed it
+    to remove a fragile dependency on a search index
+  - Drafted the architecture for an inventory service with a caching layer to
+    replace a static Ansible inventory and two in-house services
+  - Peer-mentored an engineer from another team and worked across teams
+    on architecture and tooling topics
 
   | Technologies, Products, Tools (Extract):
 
   - Linux: Ubuntu, Fedora, Debian, Alma Linux, Rocky Linux, openSUSE Leap |
-    Tools: GitLab CI/CD, Ansible, Redfish, OpenBMC, Ceph |
-    Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch |
+    Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC |
+    Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
     Languages: Go, Ruby, Python
 
   |
