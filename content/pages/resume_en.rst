@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-10-05
+:modified: 2026-10-31
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -37,7 +37,7 @@ deliver conference talks, and write production code in **Go** and **Python**.
 At AWS, I worked in a **global, fully remote role** across partner
 organizations like SUSE and Red Hat on architecture reviews, workshops,
 and open source integrations.
-AI is part of my toolkit. I currently use Claude Code for development and technical writing.
+I use AI-assisted coding daily and steer it with specs, tests and reviews to production quality.
 
 **I operate across infrastructure, systems, and code.** At NTT, I managed
 **over 1000 Linux systems and complete datacenter infrastructure
@@ -51,15 +51,15 @@ with CI/CD, and released it as open source.
 I was **Contributor and then Maintainer** of
 `pagure <https://forge.fedoraproject.org/apps/pagure>`_
 for 3 years, fixing critical CVEs and shipping releases. I've built
-**cloud-native solutions on AWS and Kubernetes**, from OpenShift operators to
+**Kubernetes operators in Go**, Helm charts, **reference architectures on AWS**,
 **infrastructure as code**, **observability integrations**, and workshop content.
 
 **I invest in depth and share what I learn.** I've earned
 **over 70 technical certifications** including **3x Kubernetes**
-(CKA, CKAD, CKS), **7x AWS** (e.g. Solutions Architect Professional),
-**18x SUSE**, **5x Red Hat** (e.g. RHCE), and **2x Azure**. I've shared
-knowledge at Partner Events like SUSECON or Red Hat Summit connect, via blog posts
-and I mentor engineers across teams on architecture and best practices.
+(CKA, CKAD, CKS in two months), **7x AWS** (e.g. Solutions Architect Professional),
+**18x SUSE**, **5x Red Hat** (e.g. RHCE), and **2x Azure**. I share
+knowledge at SUSECON, Red Hat Summit Connect and in blog posts,
+and mentor engineers across teams on architecture and best practices.
 
 .. raw:: pdf
 
@@ -139,9 +139,9 @@ Key Skills
    * - AI / ML
      -
      -
-   * - Prompt Engineering
+   * - AI-assisted Engineering
      - Amazon Bedrock
-     - Amazon SageMaker
+     - AWS Neuron on Kubernetes
 
 Career Overview
 ===============
@@ -333,7 +333,7 @@ Job History (Details)
   - Collaborated globally with SUSE and Red Hat on co-sell activities and joint customer
     opportunities alongside AWS account teams and partner field teams
   - Supported customers through architecture reviews, workshops, and hands-on troubleshooting
-  - Created reference architectures, implementation guides, and documentation for partner solutions
+  - Built reusable workshop content and reference architectures for AWS and partner field teams
   - Engaged with AWS product teams to share customer feedback and partner requirements
   - Built automated CI/CD pipeline for AWS Neuron kernel module container images on OpenShift,
     including the initial Neuron Operator in Go
