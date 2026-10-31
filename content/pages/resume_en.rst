@@ -190,6 +190,14 @@ My `GitHub Profile <https://github.com/wombelix>`_ provides more activity insigh
   Maintained and contributed to AWS-related packages, adopting orphaned
   and creating new packages, backporting patches and ensuring compatibility.
 
+- Personal platform as code: `AWS Organization <https://github.com/wombelix/infra-aws-org>`_,
+  `k3s with Flux <https://github.com/wombelix/k8s-mgmt>`_ and
+  `git repositories <https://github.com/wombelix/git-repo-mgmt>`_ managed with
+  CloudFormation, Ansible and OpenTofu
+
+- `AI-assisted coding setup <https://github.com/wombelix/dotfiles/tree/main/claude>`_:
+  Claude Code rules, settings and MCP servers
+
 - `params2env - AWS SSM Parameter Store to Environment variables <https://github.com/wombelix/params2env>`_
 
 - `OpenTofu / Terraform Provider for sourcehut (sr.ht) <https://github.com/wombelix/terraform-provider-sourcehut>`_
@@ -201,8 +209,6 @@ My `GitHub Profile <https://github.com/wombelix>`_ provides more activity insigh
 - [Original author] `Kmod with KMM for AI Chips on AWS <https://github.com/awslabs/kmod-with-kmm-for-ai-chips-on-aws>`_
 
 - [Original author] `AWS Neuron GPU Operator for OpenShift <https://github.com/awslabs/operator-for-ai-chips-on-aws>`_
-
-- `AWS Samples - ROSA Patterns <https://github.com/aws-samples/rosa-patterns>`_
 
 - `AWS Samples - SUSE Linux on AWS Workshop <https://github.com/aws-samples/suse-linux-on-aws-workshop>`_
 
