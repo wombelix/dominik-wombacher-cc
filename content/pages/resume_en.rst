@@ -341,7 +341,7 @@ Job History (Details)
   - Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service, packaged as
     Helm chart and released as open source
   - Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
-  - Spoke at KubeCon, SUSECON, openSUSE Conference and Red Hat Summit Connect
+  - Presented at SUSECON, openSUSE Conference, Red Hat Summit Connect and KubeCon booths
 
   | Technologies, Products, Tools (Extract):
 
@@ -363,12 +363,12 @@ Job History (Details)
   |
   | Highlights:
 
-  - Managed engineering and operations team in Germany and Czech Republic
+  - Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
   - Built automation solutions in Python, Ansible, and Java for provisioning and reporting
   - Drove engineering culture shift toward automation and mentored engineers on best practices
   - Collaborated with global delivery units on process optimization and standardization
-  - Drove cost optimization initiatives and infrastructure budget planning
-  - Owned datacenter infrastructure and served as escalation contact for critical incidents
+  - Lowered costs and response times by upskilling the team to insource externally bought services
+  - Owned datacenter infrastructure and budget, and served as escalation contact for critical incidents
 
   | Technologies, Products, Tools:
 
