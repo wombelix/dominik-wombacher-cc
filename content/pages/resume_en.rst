@@ -121,8 +121,8 @@ Key Skills
    * - Microsoft Azure
      - AWX / AAP
      - AWS CloudFormation and CDK
-   * - Serverless (Lambda)
-     - Salt
+   * - Hetzner Cloud
+     - Event-driven Automation
      - Pulumi
 
 .. list-table::
