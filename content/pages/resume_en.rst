@@ -34,16 +34,16 @@ to detail-level debugging.
 I build reference architectures and infrastructure automation with
 **OpenTofu/Terraform**, create technical workshops and content,
 deliver conference talks, and write production code in **Go** and **Python**.
-At AWS, I worked in a **global, fully remote role** across partner
+At **AWS**, I worked in a **global, fully remote role** across partner
 organizations like SUSE and Red Hat on architecture reviews, workshops,
 and open source integrations.
-I use AI coding agents daily and **build AI review pipelines with measurable quality**.
+I use **AI coding agents** daily and **build AI review pipelines with measurable quality**.
 
 **I operate across infrastructure, systems, and code.** At NTT, I managed
-**over 1000 Linux systems and complete datacenter infrastructure
-across two locations**. I troubleshoot from network packets to application
-code. **I understand enterprise environments and the challenges
-of modernizing them.**
+**over 1000 Linux systems** and complete datacenter infrastructure
+across two locations. I troubleshoot from network packets to application
+code. I understand enterprise environments and the challenges
+of modernizing them.
 
 **I write code and build tools that others can use.** For SUSE's
 AWS security competency, I wrote a Fluent Bit output plugin in Go, created a Helm chart
@@ -52,12 +52,12 @@ I was **Contributor and then Maintainer** of
 `pagure <https://forge.fedoraproject.org/apps/pagure>`_
 for 3 years, fixing critical CVEs and shipping releases. I've built
 **Kubernetes operators in Go**, Helm charts, **reference architectures on AWS**,
-**infrastructure as code**, **observability integrations**, and workshop content.
+infrastructure as code, **observability integrations**, and **workshop content**.
 
 **I invest in depth and share what I learn.** I've earned
 **over 70 technical certifications** including **3x Kubernetes**
 (CKA, CKAD, CKS in two months), **7x AWS** (e.g. Solutions Architect Professional),
-**18x SUSE**, **5x Red Hat** (e.g. RHCE), and **2x Azure**. I share
+18x SUSE, 5x Red Hat (e.g. RHCE), and 2x Azure. I share
 knowledge at SUSECON, Red Hat Summit Connect and in blog posts,
 and mentor engineers across teams on architecture and best practices.
 
@@ -80,7 +80,7 @@ Key Skills
      - Amazon Bedrock
      - Model Context Protocol (MCP)
    * - Claude Code
-     - LLM Evals (promptfoo)
+     - LLM Evaluations (promptfoo)
      - AI Code Review
 
 .. list-table::
