@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-10-31
+:modified: 2026-11-08
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -37,7 +37,7 @@ deliver conference talks, and write production code in **Go** and **Python**.
 At AWS, I worked in a **global, fully remote role** across partner
 organizations like SUSE and Red Hat on architecture reviews, workshops,
 and open source integrations.
-I use AI-assisted coding daily and steer it with specs, tests and reviews to production quality.
+I use AI coding agents daily and **build AI review pipelines with measurable quality**.
 
 **I operate across infrastructure, systems, and code.** At NTT, I managed
 **over 1000 Linux systems and complete datacenter infrastructure
@@ -67,6 +67,21 @@ and mentor engineers across teams on architecture and best practices.
 
 Key Skills
 ==========
+
+.. list-table::
+   :width: 100%
+   :widths: 33 33 33
+   :header-rows: 1
+
+   * - AI / ML
+     -
+     -
+   * - AI-assisted Engineering
+     - Amazon Bedrock
+     - Model Context Protocol (MCP)
+   * - Claude Code
+     - LLM Evals (promptfoo)
+     - AI Code Review
 
 .. list-table::
    :width: 100%
@@ -130,18 +145,6 @@ Key Skills
    * - FreeBSD / Unix
      - Fluent Bit
      - Workshop Delivery
-
-.. list-table::
-   :width: 100%
-   :widths: 33 33 33
-   :header-rows: 1
-
-   * - AI / ML
-     -
-     -
-   * - AI-assisted Engineering
-     - Amazon Bedrock
-     - AWS Neuron on Kubernetes
 
 Career Overview
 ===============
@@ -274,23 +277,24 @@ Job History (Details)
   |
   | Highlights:
 
-  - Lead the modernization of a large legacy Ruby on Rails management application
-    end to end: project plan, epics, reverse engineering and most of the code
-  - Removed unused features and code paths, upgraded dependencies, restored
-    CI/CD pipelines and image builds, and set up Flux deployments on Kubernetes
+  - Lead the modernization of a large legacy Ruby on Rails admin application end to end:
+    project plan, reverse engineering, most of the coding, dependency upgrades, removal of
+    unused code, restored CI/CD and image builds, and Flux deployments on Kubernetes
+  - Brought Claude Code into the Rails modernization with project rules (CLAUDE.md),
+    skills and sub-agents that separate test writing from implementation
+  - Built a reusable GitLab CI template and image for AI merge request reviews with
+    Claude Code and onboarded the first repository as a blueprint for other teams
+  - Built an LLM evaluation with promptfoo: repeated runs of reference merge requests
+    against GLM-5.3-Flash, scored by Claude Opus as judge
   - Designed exclusive event claiming for the incident automation, enabling
     deterministic remediation such as automatic host evacuation on hardware faults
-  - Researched credential-less BMC vendor and model detection and proposed it
-    to remove a fragile dependency on a search index
   - Drafted the architecture for an inventory service with a caching layer to
     replace a static Ansible inventory and two in-house services
-  - Peer-mentored an engineer from another team and worked across teams
-    on architecture and tooling topics
 
   | Technologies, Products, Tools (Extract):
 
   - Linux: Ubuntu, Fedora, Debian, Alma Linux, Rocky Linux, openSUSE Leap |
-    Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC |
+    Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC | AI: Claude Code, promptfoo, GLM |
     Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
     Languages: Go, Ruby, Python
 
