@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-
 # SPDX-FileCopyrightText: 2023 Dominik Wombacher <dominik@wombacher.cc>
 #
 # SPDX-License-Identifier: CC0-1.0
@@ -11,10 +9,11 @@
 
 import os
 import sys
+
 sys.path.append(os.curdir)
 from pelicanconf import *
 
-SITEURL = 'https://dominik.wombacher.cc'
+SITEURL = "https://dominik.wombacher.cc"
 RELATIVE_URLS = False
 
 DELETE_OUTPUT_DIRECTORY = True
