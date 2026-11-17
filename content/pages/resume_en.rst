@@ -64,8 +64,8 @@ at conferences like SUSECON and Red Hat Summit Connect and in webinars.
 I create reusable workshops, demos and blog posts. I'm the original
 author of two AWS Labs projects and packaged AWS tools for Fedora and EPEL.
 I contribute upstream and maintained Fedora's former git forge for almost
-three years. My code, talks and blog posts are public and linked at the
-end of the resume.
+three years. Selected open source work, talks and blog posts with links
+follow later in the resume.
 
 Key Skills
 ==========
