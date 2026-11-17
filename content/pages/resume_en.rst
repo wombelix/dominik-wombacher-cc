@@ -121,99 +121,6 @@ Career Overview
 
   - **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
 
-.. raw:: pdf
-
-  PageBreak
-
-Open Source
-===========
-
-Extract of code contributions and projects.
-My `GitHub Profile <https://github.com/wombelix>`_ provides more activity insights.
-
-- `pagure (2022-2025) <https://forge.fedoraproject.org/apps/pagure>`_:
-  Contributor and later Maintainer for
-  `almost 3 years <{filename}/posts/2025/stepping-down-as-pagure-maintainer_en.rst>`_.
-  Led efforts to revive the project, fixing bugs, updating
-  dependencies, addressing critical CVEs and releasing new versions.
-
-- `Packaging for Fedora, EPEL (2024-2025) <{tag}Packaging>`_:
-  Maintained and contributed to AWS-related packages, adopting orphaned
-  and creating new packages, backporting patches and ensuring compatibility.
-
-- Personal platform as code: `AWS Organization <https://github.com/wombelix/infra-aws-org>`_,
-  `k3s with Flux <https://github.com/wombelix/k8s-mgmt>`_ and
-  `git repositories <https://github.com/wombelix/git-repo-mgmt>`_ managed with
-  CloudFormation, Ansible and OpenTofu
-
-- `AI-assisted coding setup <https://github.com/wombelix/dotfiles/tree/main/claude>`_:
-  Claude Code rules, settings and MCP servers
-
-- `params2env - AWS SSM Parameter Store to Environment variables <https://github.com/wombelix/params2env>`_
-
-- `OpenTofu / Terraform Provider for sourcehut (sr.ht) <https://github.com/wombelix/terraform-provider-sourcehut>`_
-
-- [Original author] `Demo: Rancher on IONOS Cloud OpenTofu / Terraform IaC <https://github.com/SUSE-Technical-Marketing/demo-rancher-on-ionos-cloud>`_
-
-- `Harvester UI Extension <https://github.com/harvester/harvester-ui-extension>`_ (`feat: Introduce VM Import UI flow pages <https://github.com/harvester/harvester-ui-extension/pull/642>`_)
-
-- [Original author] `Kmod with KMM for AI Chips on AWS <https://github.com/awslabs/kmod-with-kmm-for-ai-chips-on-aws>`_
-
-- [Original author] `AWS Neuron GPU Operator for OpenShift <https://github.com/awslabs/operator-for-ai-chips-on-aws>`_
-
-- `AWS Samples - SUSE Linux on AWS Workshop <https://github.com/aws-samples/suse-linux-on-aws-workshop>`_
-
-- `git-remote-s3 <https://github.com/awslabs/git-remote-s3>`_ (`feat: Create and upload zip archive on git push <https://github.com/awslabs/git-remote-s3/pull/16>`_)
-
-Public Speaking & Blogs
-=======================
-
-Extract of virtual and in-person public speaking engagements.
-
-**Public Speaking (Virtual)**
-
-- `SUSECON Digital 23 - SUSE ALP prototype on AWS <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
-
-- NeuVector on AWS Webinar (`Recording <https://more.suse.com/rs/937-DCH-261/images/Best%20Practices%20for%20Securing%20Container%20Workloads%20with%20NeuVector%20on%20AWS%20EMEA%20Recording.mp4>`_, `Slides <https://more.suse.com/rs/937-DCH-261/images/SUSE%20Best%20Practices%20for%20Cloud%20Native%20Security%20on%20AWS%20EMEA%20Slides.pdf>`_)
-
-- `Best Practices for Zero Trust Container Security NeuVector on AWS <https://www.brighttalk.com/webcast/11477/614686>`_
-
-- Monthly SUSE for SAP Partner Spotlight - AWS European Sovereign Cloud - Sep 2024 (`#1 <https://attendee.gotowebinar.com/recording/8775411650533134941>`_, `#2 <https://attendee.gotowebinar.com/recording/8952529779634769921>`_)
-
-**Public Speaking (In-Person)**
-
-- Kubecon Europe 2023, Amsterdam Netherlands - Rancher by SUSE booth - Rancher on Amazon EKS
-
-- `SUSECON 23, Munich Germany - Rancher integration with AWS services <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
-
-- `openSUSE Conference 2023, Nuremberg Germany - openSUSE ALP prototype on AWS <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
-
-- `openSUSE Conference 2023, Nuremberg Germany - Rancher integration with AWS services <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
-
-- Red Hat Summit Connect 2023, Utrecht Netherlands - Red Hat Openshift Service on AWS
-
-- SUSECON 24, Berlin Germany - NeuVector Integration into AWS CodePipeline CI/CD Workflow
-
-- `openSUSE Community Summit, Berlin Germany - Pagure CI integration with AWS CodePipeline <https://events.opensuse.org/conferences/CSBerlin/program/proposals/4608>`_
-
-- `openSUSE Conference 2024, Nuremberg Germany - NeuVector Integration into AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
-
-- `openSUSE Conference 2024, Nuremberg Germany - Pagure CI integration with AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
-
-**Blogs**
-
-Extract of published Blogs.
-
-- `Deploy Rancher Prime on IONOS Cloud <https://www.suse.com/c/deploy-suse-rancher-prime-on-ionos-cloud/>`_
-
-- `Send SUSE Security (NeuVector) events to AWS CloudTrail Lake <https://www.suse.com/c/send-suse-security-neuvector-events-to-aws-cloudtrail-lake/>`_
-
-- `Protect AWS CodePipeline CI/CD workflows with SUSE Security <https://www.suse.com/c/protect-aws-codepipeline-ci-cd-workflows-with-suse-security/>`_
-
-.. raw:: pdf
-
-  PageBreak
-
 Job History (Details)
 =====================
 
@@ -436,6 +343,95 @@ Job History (Details)
   - 1st Level Support
   - End-User Helpdesk
   - On-site Support
+
+.. raw:: pdf
+
+  PageBreak
+
+Open Source
+===========
+
+Extract of code contributions and projects.
+My `GitHub Profile <https://github.com/wombelix>`_ provides more activity insights.
+
+- `pagure (2022-2025) <https://forge.fedoraproject.org/apps/pagure>`_:
+  Contributor and later Maintainer for
+  `almost 3 years <{filename}/posts/2025/stepping-down-as-pagure-maintainer_en.rst>`_.
+  Led efforts to revive the project, fixing bugs, updating
+  dependencies, addressing critical CVEs and releasing new versions.
+
+- `Packaging for Fedora, EPEL (2024-2025) <{tag}Packaging>`_:
+  Maintained and contributed to AWS-related packages, adopting orphaned
+  and creating new packages, backporting patches and ensuring compatibility.
+
+- Personal platform as code: `AWS Organization <https://github.com/wombelix/infra-aws-org>`_,
+  `k3s with Flux <https://github.com/wombelix/k8s-mgmt>`_ and
+  `git repositories <https://github.com/wombelix/git-repo-mgmt>`_ managed with
+  CloudFormation, Ansible and OpenTofu
+
+- `AI-assisted coding setup <https://github.com/wombelix/dotfiles/tree/main/claude>`_:
+  Claude Code rules, settings and MCP servers
+
+- `params2env - AWS SSM Parameter Store to Environment variables <https://github.com/wombelix/params2env>`_
+
+- `OpenTofu / Terraform Provider for sourcehut (sr.ht) <https://github.com/wombelix/terraform-provider-sourcehut>`_
+
+- [Original author] `Demo: Rancher on IONOS Cloud OpenTofu / Terraform IaC <https://github.com/SUSE-Technical-Marketing/demo-rancher-on-ionos-cloud>`_
+
+- `Harvester UI Extension <https://github.com/harvester/harvester-ui-extension>`_ (`feat: Introduce VM Import UI flow pages <https://github.com/harvester/harvester-ui-extension/pull/642>`_)
+
+- [Original author] `Kmod with KMM for AI Chips on AWS <https://github.com/awslabs/kmod-with-kmm-for-ai-chips-on-aws>`_
+
+- [Original author] `AWS Neuron GPU Operator for OpenShift <https://github.com/awslabs/operator-for-ai-chips-on-aws>`_
+
+- `AWS Samples - SUSE Linux on AWS Workshop <https://github.com/aws-samples/suse-linux-on-aws-workshop>`_
+
+- `git-remote-s3 <https://github.com/awslabs/git-remote-s3>`_ (`feat: Create and upload zip archive on git push <https://github.com/awslabs/git-remote-s3/pull/16>`_)
+
+Public Speaking & Blogs
+=======================
+
+Extract of virtual and in-person public speaking engagements.
+
+**Public Speaking (Virtual)**
+
+- `SUSECON Digital 23 - SUSE ALP prototype on AWS <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
+
+- NeuVector on AWS Webinar (`Recording <https://more.suse.com/rs/937-DCH-261/images/Best%20Practices%20for%20Securing%20Container%20Workloads%20with%20NeuVector%20on%20AWS%20EMEA%20Recording.mp4>`_, `Slides <https://more.suse.com/rs/937-DCH-261/images/SUSE%20Best%20Practices%20for%20Cloud%20Native%20Security%20on%20AWS%20EMEA%20Slides.pdf>`_)
+
+- `Best Practices for Zero Trust Container Security NeuVector on AWS <https://www.brighttalk.com/webcast/11477/614686>`_
+
+- Monthly SUSE for SAP Partner Spotlight - AWS European Sovereign Cloud - Sep 2024 (`#1 <https://attendee.gotowebinar.com/recording/8775411650533134941>`_, `#2 <https://attendee.gotowebinar.com/recording/8952529779634769921>`_)
+
+**Public Speaking (In-Person)**
+
+- Kubecon Europe 2023, Amsterdam Netherlands - Rancher by SUSE booth - Rancher on Amazon EKS
+
+- `SUSECON 23, Munich Germany - Rancher integration with AWS services <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
+
+- `openSUSE Conference 2023, Nuremberg Germany - openSUSE ALP prototype on AWS <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
+
+- `openSUSE Conference 2023, Nuremberg Germany - Rancher integration with AWS services <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
+
+- Red Hat Summit Connect 2023, Utrecht Netherlands - Red Hat Openshift Service on AWS
+
+- SUSECON 24, Berlin Germany - NeuVector Integration into AWS CodePipeline CI/CD Workflow
+
+- `openSUSE Community Summit, Berlin Germany - Pagure CI integration with AWS CodePipeline <https://events.opensuse.org/conferences/CSBerlin/program/proposals/4608>`_
+
+- `openSUSE Conference 2024, Nuremberg Germany - NeuVector Integration into AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
+
+- `openSUSE Conference 2024, Nuremberg Germany - Pagure CI integration with AWS CodePipeline <{filename}../posts/2024/recordings-of-my-sessions-at-opensuse-conference-2024-are-online_en.rst>`_
+
+**Blogs**
+
+Extract of published Blogs.
+
+- `Deploy Rancher Prime on IONOS Cloud <https://www.suse.com/c/deploy-suse-rancher-prime-on-ionos-cloud/>`_
+
+- `Send SUSE Security (NeuVector) events to AWS CloudTrail Lake <https://www.suse.com/c/send-suse-security-neuvector-events-to-aws-cloudtrail-lake/>`_
+
+- `Protect AWS CodePipeline CI/CD workflows with SUSE Security <https://www.suse.com/c/protect-aws-codepipeline-ci-cd-workflows-with-suse-security/>`_
 
 .. raw:: pdf
 
