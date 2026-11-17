@@ -112,8 +112,8 @@ SITEMAP = {
 }
 PDF_STRIP_ELEMENTS_WITH_CLASSES = ["no-pdf"]
 PDF_STRIP_METADATA = True
-PDF_STYLE_PATH = "pdf-styles"
-PDF_STYLE = "site"
+PDF_STYLE_PATH = "styles"
+PDF_STYLE = "pdf"
 PDF_DATE_FORMAT = "%Y-%m-%d"
 PDF_HEADER = "###Title###"
 PDF_FOOTER = """
