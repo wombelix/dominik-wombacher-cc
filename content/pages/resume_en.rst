@@ -238,9 +238,9 @@ Active Directory | SAP: HANA TDI | Languages: Python, Bash, PowerShell
 Owner / Self-employed | Wombacher.IT
 ------------------------------------
 
-Jan 2007 - Mar 2019 | Company: various | Sector: various
+Jan 2007 - Mar 2019 | Self-employed | Sector: various
 
-**Summary:**
+**Focus:**
 
 2nd / 3rd Level Support, ITIL / Operations, DevOps / Software Engineering,
 Virtualization / Storage, Datacenter / Hosting, IT Outsourcing, On-site Support,
