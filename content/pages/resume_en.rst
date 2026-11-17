@@ -31,8 +31,8 @@ Resume: Dominik Wombacher
 
 ----
 
-About me
-========
+Summary
+=======
 
 **I'm an architect and engineer with 20+ years from datacenter operations
 to cloud and AI.** I can take a solution from the first design to a working
@@ -68,7 +68,7 @@ providers and CLI tools. I'm the original author of two AWS Labs projects,
 contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
 years I was a maintainer of Fedora's former git forge.
 Open source work, talks, blog posts and all certifications follow after the
-job history.
+professional experience.
 
 Key Skills
 ==========
@@ -106,7 +106,7 @@ Contact
 
 **Email:** dominik@wombacher.cc |
 **LinkedIn:** `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_ |
-**Github:** `wombelix <https://github.com/wombelix>`_
+**GitHub:** `wombelix <https://github.com/wombelix>`_
 
 .. raw:: pdf
 
@@ -129,8 +129,8 @@ Career Overview
 
   - **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
 
-Job History (Details)
-=====================
+Professional Experience
+=======================
 
 Sr. Software Developer / Site Reliability Engineer (SRE) | Hetzner Cloud
 ------------------------------------------------------------------------
@@ -219,7 +219,7 @@ Aug 2020 - Sep 2022 | Remote | Permanent | Business Unit: MAN | Network & IT Ser
 - Drove engineering culture shift toward automation and mentored engineers on best practices
 - Collaborated with global delivery units on process optimization and standardization
 - Lowered costs and response times by upskilling the team to insource externally bought services
-- Owned datacenter infrastructure and budget, and served as escalation contact for critical incidents
+- Owned 1000+ Linux systems, the datacenter infrastructure in two locations and its budget. Escalation contact for critical incidents
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster) |
 Networking: Cisco (UCS, Nexus, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
@@ -250,8 +250,8 @@ Management: SUSE Manager/Uyuni, Red Hat Satellite, Ansible | CI/CD: Jenkins |
 Monitoring: Observium, Grafana | Backup: Commvault | Security: CyberArk, Cisco ISE,
 Active Directory | SAP: HANA TDI | Languages: Python, Bash, PowerShell
 
-Self-Employed / Company owner / Freelancer
-------------------------------------------
+Owner / Self-employed | Wombacher.IT
+------------------------------------
 
 Jan 2007 - Mar 2019 | Company: various | Sector: various
 
@@ -367,7 +367,7 @@ Extract of virtual and in-person public speaking engagements.
 
 **Public Speaking (In-Person)**
 
-- Kubecon Europe 2023, Amsterdam Netherlands - Rancher by SUSE booth - Rancher on Amazon EKS
+- KubeCon Europe 2023, Amsterdam Netherlands - Rancher by SUSE booth - Rancher on Amazon EKS
 
 - `SUSECON 23, Munich Germany - Rancher integration with AWS services <{filename}../posts/2023/susecon-2023-recordings-public-available-on-youtube_en.rst>`_
 
@@ -375,7 +375,7 @@ Extract of virtual and in-person public speaking engagements.
 
 - `openSUSE Conference 2023, Nuremberg Germany - Rancher integration with AWS services <{filename}../posts/2023/recordings-of-my-sessions-at-opensuse-conference-2023-are-online_en.rst>`_
 
-- Red Hat Summit Connect 2023, Utrecht Netherlands - Red Hat Openshift Service on AWS
+- Red Hat Summit Connect 2023, Utrecht Netherlands - Red Hat OpenShift Service on AWS
 
 - SUSECON 24, Berlin Germany - NeuVector Integration into AWS CodePipeline CI/CD Workflow
 
@@ -424,7 +424,7 @@ Certifications
           <{filename}/posts/certifications/suse-certified-deployment-specialist-in-sles-ha-15_en.rst>`_
 :03/2024: `AWS Certified Solutions Architect Professional
           <{filename}/posts/certifications/aws-certified-solutions-architect-professional_en.rst>`_
-:03/2024: `AWS Devops Engineer Professional
+:03/2024: `AWS DevOps Engineer Professional
           <{filename}/posts/certifications/aws-certified-devops-engineer-professional_en.rst>`_
 :08/2023: `CKS: Certified Kubernetes Security Specialist
           <{filename}/posts/certifications/cks-certified-kubernetes-security-specialist_en.rst>`_
