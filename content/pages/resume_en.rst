@@ -126,26 +126,20 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
 
 **Highlights:**
 
-- Built AI merge request reviews as a reusable GitLab CI
-  template. The first use case checks that the OpenTofu/Terraform plan
-  matches the change and flags unrelated changes or deletions
-- Replaced manual test scripts for the AI review with promptfoo LLM
-  evaluations. The first baseline passed only ~30%. Added more cases for
-  wider coverage and improved the review until over 95% passed. Used the
-  evaluations to choose GLM-5.3-Flash with low effort over Qwen
+- Built AI merge request reviews as a reusable GitLab CI template. First
+  use case: check that the OpenTofu/Terraform plan matches the change
+- Introduced promptfoo LLM evaluations for the AI review. Raised the pass
+  rate from a ~30% baseline to over 95% and used them to choose the model
 - Forked and modernized an end-of-life Rails admin application: removed
-  5000+ lines of unused code, upgraded dependencies, applied security fixes,
-  raised test coverage from 40% to ~75%
-- Set up Claude Code for the modernization with project rules, skills and
-  sub-agents that separate test writing from implementation
+  5000+ lines of unused code, raised test coverage from 40% to ~75%
+- Set up Claude Code with project rules, skills and sub-agents that
+  separate test writing from implementation
 - Improved the central CI templates and image builds used by dozens of
-  repositories. Added shared pre-commit hooks with a CI step, so local and
-  pipeline checks stay the same
+  repositories and added shared pre-commit hooks
 - Extended the incident automation so each event can trigger its own
-  actions, for example label and evacuate a host on a missing DIMM. The
-  reference implementation enables many new automated remediations
-- Drafted the architecture for an inventory service with a caching layer
-  to replace a static Ansible inventory and two in-house services
+  actions, for example evacuate a host on a missing DIMM
+- Drafted the architecture for an inventory service to replace a static
+  Ansible inventory and two in-house services
 
 **Technologies:** AI: Claude Code, promptfoo, GLM | Languages: Go, Ruby on Rails, Python |
 Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC |
