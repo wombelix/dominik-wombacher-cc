@@ -110,6 +110,8 @@ SITEMAP = {
     "changefreqs": {"articles": "daily", "indexes": "daily", "pages": "weekly"},
     "exclude": ["drafts/", "tag/", "category/", "authors/"],
 }
+PDF_STRIP_ELEMENTS_WITH_CLASSES = ["no-pdf"]
+PDF_STRIP_METADATA = True
 
 # https://bernhard.scheirle.de/posts/2016/August/17/pelican-improved-display-of-translations/
 language_lookup = {
