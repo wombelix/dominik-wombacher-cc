@@ -35,9 +35,8 @@ Summary
 =======
 
 **I'm a Solutions Architect and engineer focused on cloud and AI, with
-20+ years experience in IT.** I design and build solutions from the
-first architecture to production, working directly with customers and
-engineering teams.
+20+ years experience in IT.** I design and build solutions, working
+directly with customers and engineering teams.
 
 **I turn complex requirements into architectures and build them.** At
 **AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
