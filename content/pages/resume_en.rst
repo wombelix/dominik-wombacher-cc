@@ -34,8 +34,8 @@ Resume: Dominik Wombacher
 Summary
 =======
 
-**I'm an architect and engineer with 20+ years from datacenter operations
-to cloud and AI.** I take a solution from first design to working
+**I'm a Solutions Architect and engineer focused on cloud and AI, with
+20+ years in IT.** I take a solution from first design to working
 implementation. I'm comfortable in front of
 customers and in engineering teams.
 
@@ -57,8 +57,8 @@ the quality of such workflows with **LLM evaluations**.
 Germany and Czech Republic. I owned **1000+ Linux systems**, the datacenter
 infrastructure in two locations and its budget. I moved the team toward
 automation and grew its skills to bring externally bought services in-house.
-At Hetzner Cloud I lead the modernization of a large legacy application
-from project plan to deployment.
+At Hetzner Cloud I proposed and built a modernized fork of an end-of-life
+application my team relies on.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks**
 at conferences like SUSECON and Red Hat Summit Connect and in webinars.
@@ -134,10 +134,10 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
 - Built an LLM evaluation with promptfoo to measure review quality:
   repeated runs of reference merge requests against GLM-5.3-Flash with
   Claude Opus as judge
-- Lead the modernization of a large legacy Ruby on Rails admin application
-  end to end: project plan, reverse engineering, most of the coding,
-  dependency upgrades, restored CI/CD and image builds and Flux deployments
-  on Kubernetes
+- Forked and modernized an end-of-life Rails admin application: removed
+  unused parts, upgraded gems, applied security fixes, extended tests
+- Improved CI/CD, image builds and Flux deployments across the team's
+  tool repositories
 - Set up Claude Code for the modernization with project rules, skills and
   sub-agents that separate test writing from implementation
 - Designed exclusive event claiming for the incident automation. It enables
