@@ -126,12 +126,13 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
 
 **Highlights:**
 
-- Built AI merge request reviews with Claude Code as a reusable GitLab CI
-  template. The first use case checks that the OpenTofu plan matches the
-  change and flags unrelated changes or deletions
-- Tuned the AI review with promptfoo LLM evaluations (3 to 11 cases,
-  Claude Opus as judge). Raised the pass rate from ~30% to over 95% and
-  chose GLM-5.3-Flash with low effort over Qwen
+- Built AI merge request reviews as a reusable GitLab CI
+  template. The first use case checks that the OpenTofu/Terraform plan
+  matches the change and flags unrelated changes or deletions
+- Replaced manual test scripts for the AI review with promptfoo LLM
+  evaluations. The first baseline passed only ~30%. Added more cases for
+  wider coverage and improved the review until over 95% passed. Used the
+  evaluations to choose GLM-5.3-Flash with low effort over Qwen
 - Forked and modernized an end-of-life Rails admin application: removed
   5000+ lines of unused code, upgraded dependencies, applied security fixes,
   raised test coverage from 40% to ~75%
