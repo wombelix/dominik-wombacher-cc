@@ -132,19 +132,23 @@ Job History (Details)
   |
   | Highlights:
 
-  - Lead the modernization of a large legacy Ruby on Rails admin application end to end:
-    project plan, reverse engineering, most of the coding, dependency upgrades, removal of
-    unused code, restored CI/CD and image builds, and Flux deployments on Kubernetes
-  - Brought Claude Code into the Rails modernization with project rules (CLAUDE.md),
-    skills and sub-agents that separate test writing from implementation
-  - Built a reusable GitLab CI template and image for AI merge request reviews with
-    Claude Code and onboarded the first repository as a blueprint for other teams
-  - Built an LLM evaluation with promptfoo: repeated runs of reference merge requests
-    against GLM-5.3-Flash, scored by Claude Opus as judge
-  - Designed exclusive event claiming for the incident automation, enabling
-    deterministic remediation such as automatic host evacuation on hardware faults
-  - Drafted the architecture for an inventory service with a caching layer to
-    replace a static Ansible inventory and two in-house services
+  - Built a reusable GitLab CI template and image for AI merge request
+    reviews with Claude Code. Onboarded the first repository as a blueprint
+    for other teams
+  - Built an LLM evaluation with promptfoo to measure review quality:
+    repeated runs of reference merge requests against GLM-5.3-Flash with
+    Claude Opus as judge
+  - Lead the modernization of a large legacy Ruby on Rails admin application
+    end to end: project plan, reverse engineering, most of the coding,
+    dependency upgrades, restored CI/CD and image builds and Flux deployments
+    on Kubernetes
+  - Set up Claude Code for the modernization with project rules, skills and
+    sub-agents that separate test writing from implementation
+  - Designed exclusive event claiming for the incident automation. It enables
+    deterministic remediation such as automatic host evacuation on hardware
+    faults
+  - Drafted the architecture for an inventory service with a caching layer
+    to replace a static Ansible inventory and two in-house services
 
   | Technologies, Products, Tools (Extract):
 
