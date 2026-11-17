@@ -33,6 +33,7 @@ Resume: Dominik Wombacher
 
 .. contents::
 	:local:
+	:depth: 1
 	:class: no-pdf
 
 .. class:: no-pdf
@@ -124,229 +125,157 @@ Career Overview
 Job History (Details)
 =====================
 
-**May 2026 - Present**
+Sr. Software Developer / Site Reliability Engineer (SRE) | Hetzner Cloud | May 2026 - Present
+---------------------------------------------------------------------------------------------
 
-  | Position: Sr. Software Developer / Site Reliability Engineer (SRE) | Permanent
-  | Company: Hetzner Cloud | Remote
-  | Sector: Cloud Computing
-  |
-  | Highlights:
+Remote | Permanent | Cloud Computing
 
-  - Built a reusable GitLab CI template and image for AI merge request
-    reviews with Claude Code. Onboarded the first repository as a blueprint
-    for other teams
-  - Built an LLM evaluation with promptfoo to measure review quality:
-    repeated runs of reference merge requests against GLM-5.3-Flash with
-    Claude Opus as judge
-  - Lead the modernization of a large legacy Ruby on Rails admin application
-    end to end: project plan, reverse engineering, most of the coding,
-    dependency upgrades, restored CI/CD and image builds and Flux deployments
-    on Kubernetes
-  - Set up Claude Code for the modernization with project rules, skills and
-    sub-agents that separate test writing from implementation
-  - Designed exclusive event claiming for the incident automation. It enables
-    deterministic remediation such as automatic host evacuation on hardware
-    faults
-  - Drafted the architecture for an inventory service with a caching layer
-    to replace a static Ansible inventory and two in-house services
+- Built a reusable GitLab CI template and image for AI merge request
+  reviews with Claude Code. Onboarded the first repository as a blueprint
+  for other teams
+- Built an LLM evaluation with promptfoo to measure review quality:
+  repeated runs of reference merge requests against GLM-5.3-Flash with
+  Claude Opus as judge
+- Lead the modernization of a large legacy Ruby on Rails admin application
+  end to end: project plan, reverse engineering, most of the coding,
+  dependency upgrades, restored CI/CD and image builds and Flux deployments
+  on Kubernetes
+- Set up Claude Code for the modernization with project rules, skills and
+  sub-agents that separate test writing from implementation
+- Designed exclusive event claiming for the incident automation. It enables
+  deterministic remediation such as automatic host evacuation on hardware
+  faults
+- Drafted the architecture for an inventory service with a caching layer
+  to replace a static Ansible inventory and two in-house services
 
-  | Technologies, Products, Tools (Extract):
+**Technologies:** Linux: Ubuntu, Fedora, Debian, Alma Linux, Rocky Linux, openSUSE Leap |
+Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC | AI: Claude Code, promptfoo, GLM |
+Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
+Languages: Go, Ruby, Python
 
-  - Linux: Ubuntu, Fedora, Debian, Alma Linux, Rocky Linux, openSUSE Leap |
-    Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC | AI: Claude Code, promptfoo, GLM |
-    Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
-    Languages: Go, Ruby, Python
+Solution Architect | SUSE | Nov 2025 - Feb 2026
+-----------------------------------------------
 
-  |
+Remote | Permanent | Enterprise Linux & Cloud Native Solutions
 
-----
+- Designed a reference architecture for high-availability Rancher on IONOS Cloud,
+  automated with OpenTofu/Terraform and published on the SUSE blog
+- Worked with DACH region customers and partners as part of account teams
+- Developed VM Import UI feature for Harvester using TypeScript/Vue.js and contributed
+  it upstream to harvester-ui-extension project
 
-**November 2025 - February 2026**
+**Technologies:** Kubernetes: RKE2, K3s, Rancher | SUSE: Security (NeuVector),
+Virtualization (Harvester), SLES | Tools: OpenTofu, Terraform, Helm |
+Languages: TypeScript, Vue.js | Cloud: IONOS
 
-  | Position: Solution Architect | Permanent
-  | Company: SUSE | Remote
-  | Sector: Enterprise Linux & Cloud Native Solutions
-  |
-  | Highlights:
+Sr. Partner Solutions Architect (SA III, L6) - Linux (SUSE & Red Hat) | Amazon Web Services (AWS) | Oct 2022 - Oct 2025
+-----------------------------------------------------------------------------------------------------------------------
 
-  - Designed a reference architecture for high-availability Rancher on IONOS Cloud,
-    automated with OpenTofu/Terraform and published on the SUSE blog
-  - Worked with DACH region customers and partners as part of account teams
-  - Developed VM Import UI feature for Harvester using TypeScript/Vue.js and contributed
-    it upstream to harvester-ui-extension project
+Remote | Permanent | Cloud Computing
 
-  | Technologies, Products, Tools (Extract):
+- Collaborated globally with SUSE and Red Hat on co-sell activities and joint customer
+  opportunities alongside AWS account teams and partner field teams
+- Supported customers through architecture reviews, workshops, and hands-on troubleshooting
+- Built reusable workshop content and reference architectures for AWS and partner field teams
+- Engaged with AWS product teams to share customer feedback and partner requirements
+- Built automated CI/CD pipeline for AWS Neuron kernel module container images on OpenShift,
+  including the initial Neuron Operator in Go
+- Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service, packaged as
+  Helm chart and released as open source
+- Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
+- Presented at SUSECON, openSUSE Conference, Red Hat Summit Connect and KubeCon booths
 
-  - Kubernetes: RKE2, K3s, Rancher | SUSE: Security (NeuVector), Virtualization (Harvester),
-    SLES | Tools: OpenTofu, Terraform, Helm | Languages: TypeScript, Vue.js | Cloud: IONOS
+**Technologies:** AWS: EC2, EBS, EFS, ALB, NLB, EKS, ECS, ROSA, CloudFormation, Lambda, API Gateway,
+IAM, Route 53, VPC, Neuron, CDK, SDK | Kubernetes: OpenShift, K3s, RKE2, Rancher |
+SUSE: Security (NeuVector), Manager/Uyuni, SLES 12/15 | Linux: RHEL 7-10, openSUSE |
+Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScript, Bash
 
-  |
+Principal Engineer & Head of Infrastructure Operations | NTT Germany AG & Co. KG | Aug 2020 - Sep 2022
+------------------------------------------------------------------------------------------------------
 
-.. raw:: pdf
+Remote | Permanent | Business Unit: MAN | Network & IT Services
 
-  PageBreak
+- Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
+- Built automation solutions in Python, Ansible, and Java for provisioning and reporting
+- Drove engineering culture shift toward automation and mentored engineers on best practices
+- Collaborated with global delivery units on process optimization and standardization
+- Lowered costs and response times by upskilling the team to insource externally bought services
+- Owned datacenter infrastructure and budget, and served as escalation contact for critical incidents
 
-**October 2022 - October 2025**
+**Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster) |
+Networking: Cisco (UCS, Nexus, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
+Linux: SLES 12/15, RHEL 7/8, Oracle Linux 7/8, openSUSE |
+Management: SUSE Manager/Uyuni, Red Hat Satellite, AWX, Ansible |
+DevOps: Gitea, Jenkins, Docker, Kubernetes | Monitoring: Observium, Grafana |
+Security: CyberArk, Cisco ISE | SAP: HANA TDI |
+Languages: Python, Bash
 
-  | Position: Sr. Partner Solutions Architect (SA III, L6) - Linux (SUSE & Red Hat) | Permanent
-  | Company: Amazon Web Services (AWS) | Remote
-  | Sector: Cloud Computing
-  |
-  | Highlights:
+Lead Engineer Operations | NTT Germany AG & Co. KG (formerly Dimension Data) | Mar 2019 - Jul 2020
+--------------------------------------------------------------------------------------------------
 
-  - Collaborated globally with SUSE and Red Hat on co-sell activities and joint customer
-    opportunities alongside AWS account teams and partner field teams
-  - Supported customers through architecture reviews, workshops, and hands-on troubleshooting
-  - Built reusable workshop content and reference architectures for AWS and partner field teams
-  - Engaged with AWS product teams to share customer feedback and partner requirements
-  - Built automated CI/CD pipeline for AWS Neuron kernel module container images on OpenShift,
-    including the initial Neuron Operator in Go
-  - Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service, packaged as
-    Helm chart and released as open source
-  - Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
-  - Presented at SUSECON, openSUSE Conference, Red Hat Summit Connect and KubeCon booths
+Bad Homburg, Hybrid | Permanent | Business Unit: MAN | Network & IT Services
 
-  | Technologies, Products, Tools (Extract):
+- Built Universal API in Python as standardized wrapper across internal services
+- Developed patches and debugging solutions to stabilize large-scale SUSE Manager environment
+- Created web applications and CLI tools for automation and self-service workflows
+- Led troubleshooting and root cause analysis for complex infrastructure issues
+- Implemented configuration management and deployment automation using Ansible and Python
+- Provided 24/7 on-call support and emergency response for critical systems
 
-  - AWS: EC2, EBS, EFS, ALB, NLB, EKS, ECS, ROSA, CloudFormation, Lambda, API Gateway,
-    IAM, Route 53, VPC, Neuron, CDK, SDK | Kubernetes: OpenShift, K3s, RKE2, Rancher |
-    SUSE: Security (NeuVector), Manager/Uyuni, SLES 12/15 | Linux: RHEL 7-10, openSUSE |
-    Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScript, Bash
+**Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster, SnapManager) |
+Networking: Cisco (UCS, Nexus, Catalyst, MDS, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
+Linux: SLES 12/15, RHEL 7, Oracle Linux 7 | Windows: Server 2012 R2/2016 |
+Management: SUSE Manager/Uyuni, Red Hat Satellite, Ansible | CI/CD: Jenkins |
+Monitoring: Observium, Grafana | Backup: Commvault | Security: CyberArk, Cisco ISE,
+Active Directory | SAP: HANA TDI | Languages: Python, Bash, PowerShell
 
-  |
+Self-Employed / Company owner / Freelancer | Jan 2007 - Mar 2019
+----------------------------------------------------------------
 
-----
+Company: various | Sector: various
 
-**August 2020 - September 2022**
+2nd / 3rd Level Support, ITIL / Operations, DevOps / Software Engineering,
+Virtualization / Storage, Datacenter / Hosting, IT Outsourcing, On-site Support,
+Consulting, Project Management, People Management
 
-  | Position: Principal Engineer & Head of Infrastructure Operations | Permanent
-  | Company: NTT Germany AG & Co. KG | Remote
-  | Business Unit: MAN
-  | Sector: Network & IT Services
-  |
-  | Highlights:
+**Technologies:** Operating Systems: openSUSE (42, Leap 15, Tumbleweed), FreeBSD 12, Debian 7-10,
+Ubuntu 16.04/18.04, CentOS 7, Oracle Linux 7/8, RHEL 7/8, Windows Server 2000-2016,
+Windows 2000-10 | Virtualization: Proxmox, KVM, VMware vSphere, Hyper-V, FreeBSD Jails, LXC |
+Containers: Docker, Podman, Kubernetes (k8s/k3s), OCI Images | Databases: MySQL/MariaDB,
+PostgreSQL, SQLite, Microsoft SQL | Backup/Monitoring: Bareos, Icinga, Check_MK, MailStore |
+Networking: Wireguard, IPSec, OpenVPN, DHCP, DNS (Bind, PowerDNS) | Config Management: Ansible,
+Puppet/Foreman | High Availability: DRBD, Pacemaker, Corosync, Stratus everRun |
+Business Apps: Exchange 2000-2013, OTRS, OPSI, Securepoint UTM, JTL Wawi, Lexware, Datev |
+Development: Git, Gitea, GitLab, GitHub, Pagure, Open Build Service, RPM Packaging, FreeBSD Ports |
+Languages: Python, Bash, PowerShell, PHP, HTML/CSS, JavaScript, Go, C#, VB.Net, Java, Make |
+Tools: VIM, Screen/Tmux, Eclipse, VS Code/VSCodium, Remote Desktop
 
-  - Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
-  - Built automation solutions in Python, Ansible, and Java for provisioning and reporting
-  - Drove engineering culture shift toward automation and mentored engineers on best practices
-  - Collaborated with global delivery units on process optimization and standardization
-  - Lowered costs and response times by upskilling the team to insource externally bought services
-  - Owned datacenter infrastructure and budget, and served as escalation contact for critical incidents
+System Administrator | IT-Service M+W Grossostheim GmbH | Jul 2006 - Jul 2007
+-----------------------------------------------------------------------------
 
-  | Technologies, Products, Tools:
+Grossostheim | IT & Telecommunication
 
-  - Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster) |
-    Networking: Cisco (UCS, Nexus, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
-    Linux: SLES 12/15, RHEL 7/8, Oracle Linux 7/8, openSUSE |
-    Management: SUSE Manager/Uyuni, Red Hat Satellite, AWX, Ansible |
-    DevOps: Gitea, Jenkins, Docker, Kubernetes | Monitoring: Observium, Grafana |
-    Security: CyberArk, Cisco ISE | SAP: HANA TDI |
-    Languages: Python, Bash
+- 2nd Level Support
+- ITIL / Operations
+- IT Outsourcing
 
-  |
+Apprenticeship - IT Specialist, System Integration | IT-Service M+W Grossostheim GmbH | Aug 2003 - Jul 2006
+-----------------------------------------------------------------------------------------------------------
 
-.. raw:: pdf
+Grossostheim | IT & Telecommunication
 
-  PageBreak
+- 1st / 2nd Level Support
+- End-User Helpdesk
+- On-site Support
 
-**March 2019 - July 2020**
+Support Engineer | Prosol Spraytechnik GmbH | Jan 2002 - Jul 2003
+-----------------------------------------------------------------
 
-  | Position: Lead Engineer Operations | Permanent
-  | Company: NTT Germany AG & Co. KG (formerly Dimension Data) | Bad Homburg, Hybrid
-  | Business Unit: MAN
-  | Sector: Network & IT Services
-  |
-  | Highlights:
+Kleinostheim | Aerosol manufacturing
 
-  - Built Universal API in Python as standardized wrapper across internal services
-  - Developed patches and debugging solutions to stabilize large-scale SUSE Manager environment
-  - Created web applications and CLI tools for automation and self-service workflows
-  - Led troubleshooting and root cause analysis for complex infrastructure issues
-  - Implemented configuration management and deployment automation using Ansible and Python
-  - Provided 24/7 on-call support and emergency response for critical systems
-
-  | Technologies, Products, Tools:
-
-  - Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster, SnapManager) |
-    Networking: Cisco (UCS, Nexus, Catalyst, MDS, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
-    Linux: SLES 12/15, RHEL 7, Oracle Linux 7 | Windows: Server 2012 R2/2016 |
-    Management: SUSE Manager/Uyuni, Red Hat Satellite, Ansible | CI/CD: Jenkins |
-    Monitoring: Observium, Grafana | Backup: Commvault | Security: CyberArk, Cisco ISE,
-    Active Directory | SAP: HANA TDI | Languages: Python, Bash, PowerShell
-
-  |
-
-----
-
-**January 2007 - March 2019**
-
-  | Position: Self-Employed / Company owner / Freelancer
-  | Company: various
-  | Sector: various
-  |
-  | Summary:
-
-  2nd / 3rd Level Support, ITIL / Operations, DevOps / Software Engineering,
-  Virtualization / Storage, Datacenter / Hosting, IT Outsourcing, On-site Support,
-  Consulting, Project Management, People Management
-
-  | Technologies, Products, Tools:
-
-  - Operating Systems: openSUSE (42, Leap 15, Tumbleweed), FreeBSD 12, Debian 7-10,
-    Ubuntu 16.04/18.04, CentOS 7, Oracle Linux 7/8, RHEL 7/8, Windows Server 2000-2016,
-    Windows 2000-10 | Virtualization: Proxmox, KVM, VMware vSphere, Hyper-V, FreeBSD Jails, LXC |
-    Containers: Docker, Podman, Kubernetes (k8s/k3s), OCI Images | Databases: MySQL/MariaDB,
-    PostgreSQL, SQLite, Microsoft SQL | Backup/Monitoring: Bareos, Icinga, Check_MK, MailStore |
-    Networking: Wireguard, IPSec, OpenVPN, DHCP, DNS (Bind, PowerDNS) | Config Management: Ansible,
-    Puppet/Foreman | High Availability: DRBD, Pacemaker, Corosync, Stratus everRun |
-    Business Apps: Exchange 2000-2013, OTRS, OPSI, Securepoint UTM, JTL Wawi, Lexware, Datev |
-    Development: Git, Gitea, GitLab, GitHub, Pagure, Open Build Service, RPM Packaging, FreeBSD Ports |
-    Languages: Python, Bash, PowerShell, PHP, HTML/CSS, JavaScript, Go, C#, VB.Net, Java, Make |
-    Tools: VIM, Screen/Tmux, Eclipse, VS Code/VSCodium, Remote Desktop
-
-.. raw:: pdf
-
-  PageBreak
-
-**July 2006 - July 2007**
-
-  | Position: System Administrator
-  | Company: IT-Service M+W Grossostheim GmbH | Grossostheim
-  | Sector: IT & Telecommunication
-
-  Short Summary
-
-  - 2nd Level Support
-  - ITIL / Operations
-  - IT Outsourcing
-
-----
-
-**August 2003 - July 2006**
-
-  | Position: Apprenticeship - IT Specialist, System Integration
-  | Company: IT-Service M+W Grossostheim GmbH | Grossostheim
-  | Sector: IT & Telecommunication
-
-  Short Summary
-
-  - 1st / 2nd Level Support
-  - End-User Helpdesk
-  - On-site Support
-
-----
-
-**January 2002 - July 2003**
-
-  | Position: Support Engineer
-  | Company: Prosol Spraytechnik GmbH | Kleinostheim
-  | Sector: Aerosol manufacturing
-
-  Short Summary
-
-  - 1st Level Support
-  - End-User Helpdesk
-  - On-site Support
+- 1st Level Support
+- End-User Helpdesk
+- On-site Support
 
 .. raw:: pdf
 
