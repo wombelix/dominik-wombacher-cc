@@ -35,28 +35,38 @@ Summary
 =======
 
 **I'm an architect and engineer with 20+ years from datacenter operations
-to cloud and AI.** I take solutions from the first design to a working
-implementation, in front of customers and inside engineering teams.
+to cloud and AI.** I take a solution from first design to working
+implementation. I'm comfortable in front of
+customers and in engineering teams.
 
-**I turn complex requirements into architectures and build them.** As
-Sr. Partner Solutions Architect at **AWS** I ran architecture reviews and
-workshops with SUSE, Red Hat and their customers. I'm the original author
-of a **Kubernetes operator** for AWS AI chips on OpenShift.
+**I turn complex requirements into architectures and build them.** At
+**AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
+architecture reviews and workshops for customers and partners. I build
+hands-on with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an HA Rancher reference
+architecture on IONOS Cloud with **OpenTofu/Terraform**. I'm the original
+author of a **Kubernetes operator** for AWS AI chips on OpenShift.
 
-**AI has been part of my daily work for over two years.** I build
-workflows around **AI coding agents** and measure their quality with
-**LLM evaluations**. At Hetzner Cloud I built **AI code reviews** in
-GitLab CI as a blueprint for other teams.
+**AI has been part of my daily work for over two years.** I build workflows
+around **AI coding agents** with project rules, skills and separate agents
+for tests and implementation. At Hetzner Cloud I built
+**AI code reviews** in GitLab CI as a blueprint for other teams. I measure
+the quality of such workflows with **LLM evaluations**.
 
-**I lead teams and take ownership.** At NTT I led **~15 engineers** and
-owned **1000+ Linux systems** in two datacenters, including the budget.
+**I lead teams and take ownership.** At NTT I led **~15 engineers** in
+Germany and Czech Republic. I owned **1000+ Linux systems**, the datacenter
+infrastructure in two locations and its budget. I moved the team toward
+automation and grew its skills to bring externally bought services in-house.
 At Hetzner Cloud I lead the modernization of a large legacy application
-end to end.
+from project plan to deployment.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks
-and webinars**, built workshops and demos and I'm the original author of
-two AWS Labs projects. Open source work, talks and all certifications
-follow after the professional experience.
+and webinars** at conferences like SUSECON and Red Hat Summit Connect.
+I create reusable assets like workshops, demos and blog posts. Everything
+I build on my own is public, from infrastructure as code to Terraform
+providers and CLI tools. I'm the original author of two AWS Labs projects,
+contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
+years I was a maintainer of Fedora's former git forge.
+All details and certifications at the end.
 
 Key Skills
 ==========
