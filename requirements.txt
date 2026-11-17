@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: CC0-1.0
 
 pelican
-pelican-pdf @ git+https://github.com/wombelix/fork_pelican-plugins_pdf.git@527c30abaad6583112cfb13dc21aa251a3eeaba8
+pelican-pdf @ git+https://github.com/wombelix/fork_pelican-plugins_pdf.git@83c129cdc5ca1b3753f2cbb530199103430e477f
 pelican-read-more
 pelican-sitemap
 pelican-touch

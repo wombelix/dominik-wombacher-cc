@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 Dominik Wombacher <dominik@wombacher.cc>
+#
+# SPDX-License-Identifier: CC0-1.0
+
+# rst2pdf style sheet, only overrides the defaults of rst2pdf
+pageSetup:
+  margin-top: 1.2cm
+  margin-bottom: 1cm
+  margin-left: 1.5cm
+  margin-right: 1.5cm
+styles:
+  footer:
+    fontSize: 8
+  footer-left:
+    parent: footer
+    alignment: TA_LEFT
+  footer-right:
+    parent: footer
+    alignment: TA_RIGHT
+  footer-table:
+    parent: table
+    commands: []
