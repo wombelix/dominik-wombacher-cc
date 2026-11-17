@@ -42,40 +42,43 @@ Resume: Dominik Wombacher
 About me
 ========
 
-I'm a **problem solver with 20+ years of experience** across
-the entire infrastructure stack. **I understand how systems work from
-hardware through applications.** I work on complex technical challenges from big-picture architecture
-to detail-level debugging.
-**I combine deep hands-on engineering with customer-facing work.**
-I build reference architectures and infrastructure automation with
-**OpenTofu/Terraform**, create technical workshops and content,
-deliver conference talks, and write production code in **Go** and **Python**.
-At **AWS**, I worked in a **global, fully remote role** across partner
-organizations like SUSE and Red Hat on architecture reviews, workshops,
-and open source integrations.
-I use **AI coding agents** daily and **build AI review pipelines with measurable quality**.
+**I'm an architect and engineer with 20+ years from datacenter operations
+to cloud and AI.** I can take a solution from the first design to a working
+implementation. I'm as comfortable in front
+of customers as I am inside engineering teams.
 
-**I operate across infrastructure, systems, and code.** At NTT, I managed
-**over 1000 Linux systems** and complete datacenter infrastructure
-across two locations. I troubleshoot from network packets to application
-code. I understand enterprise environments and the challenges
-of modernizing them.
+**I turn complex requirements into architectures and build them.** At
+**AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
+architecture reviews and workshops for customers and partners. I build
+hands-on, for example with infrastructure as code, Kubernetes, **Go** and
+**Python**. At SUSE I built a high-availability Rancher reference
+architecture on IONOS Cloud with **OpenTofu/Terraform**. I'm the original
+author of a **Kubernetes operator** for AWS AI chips on OpenShift.
 
-**I write code and build tools that others can use.** For SUSE's
-AWS security competency, I wrote a Fluent Bit output plugin in Go, created a Helm chart
-with CI/CD, and released it as open source.
-I was **Contributor and then Maintainer** of
-`pagure <https://forge.fedoraproject.org/apps/pagure>`_
-for 3 years, fixing critical CVEs and shipping releases. I've built
-**Kubernetes operators in Go**, Helm charts, **reference architectures on AWS**,
-infrastructure as code, **observability integrations**, and **workshop content**.
+**AI has been part of my daily work for over two years.** I build workflows
+around **AI coding agents** with project rules, reusable skills and
+separate agents for tests and implementation. At Hetzner Cloud I built
+**AI code reviews** in GitLab CI as a blueprint for other teams. I measure
+the quality of such workflows with **LLM evaluations**.
 
-**I invest in depth and share what I learn.** I've earned
-**over 70 technical certifications** including **3x Kubernetes**
-(CKA, CKAD, CKS in two months), **7x AWS** (e.g. Solutions Architect Professional),
-18x SUSE, 5x Red Hat (e.g. RHCE), and 2x Azure. I share
-knowledge at SUSECON, Red Hat Summit Connect and in blog posts,
-and mentor engineers across teams on architecture and best practices.
+**I lead teams and take ownership.** At NTT I led **~15 engineers** in
+Germany and Czech Republic. I owned **1000+ Linux systems**, the datacenter
+infrastructure in two locations and its budget. I moved the team toward
+automation and grew its skills to bring externally bought services in-house.
+At Hetzner Cloud I lead the modernization of a large legacy application end
+to end, from project plan to deployment.
+
+**I believe in open source and in sharing knowledge.** I gave **10+ talks
+and webinars** at conferences like SUSECON and Red Hat Summit Connect.
+I create reusable assets like workshops, demos and blog posts. Everything
+I build on my own is public, from infrastructure as code to Terraform
+providers and CLI tools. I'm the original author of two AWS Labs projects,
+contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
+years I was a maintainer of Fedora's former git forge.
+
+**Certifications are my structured way to learn a topic in depth.** I earned
+**70+ certifications** across AWS, Kubernetes, Red Hat, SUSE and Azure,
+including AWS Solutions Architect Professional, CKA, CKAD and CKS.
 
 .. raw:: pdf
 
