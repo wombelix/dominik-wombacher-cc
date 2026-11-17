@@ -67,10 +67,8 @@ I build on my own is public, from infrastructure as code to Terraform
 providers and CLI tools. I'm the original author of two AWS Labs projects,
 contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
 years I was a maintainer of Fedora's former git forge.
-
-**Certifications are my structured way to learn a topic in depth.** I earned
-**70+ certifications** across AWS, Kubernetes, Red Hat, SUSE and Azure,
-including AWS Solutions Architect Professional, CKA, CKAD and CKS.
+Open source work, talks, blog posts and all certifications follow after the
+job history.
 
 Key Skills
 ==========
@@ -80,8 +78,8 @@ Key Skills
   Model Context Protocol (MCP)
 - **Cloud:** Amazon Web Services (AWS), Microsoft Azure, Hetzner Cloud,
   IONOS Cloud
-- **Containers & Kubernetes:** Kubernetes (k8s), EKS, OpenShift, Rancher,
-  K3s, RKE2, Helm, Docker, Podman
+- **Containers:** Kubernetes, EKS, ECS, OpenShift, Rancher,
+  Helm, Docker, Podman
 - **Infrastructure as Code & Automation:** OpenTofu/Terraform, AWS
   CloudFormation, AWS CDK, Pulumi, Ansible, AWX/AAP, event-driven automation
 - **CI/CD & GitOps:** GitHub Actions, GitLab CI/CD, AWS CodePipeline, Flux
@@ -89,18 +87,26 @@ Key Skills
 - **Observability:** Grafana, Prometheus, OpenTelemetry, Fluent Bit
 - **Operating Systems:** SUSE (SLES, openSUSE), Red Hat (RHEL, Fedora),
   Debian, Ubuntu, FreeBSD
-- **Architecture & Leadership:** solution design, architecture reviews,
-  technical leadership, mentoring, workshop delivery, technical writing
+- **Architecture & Delivery:** solution architecture, workshops,
+  public speaking, technical writing
+- **Languages:** English (fluent), German (native)
+
+Key Certifications
+==================
+
+AWS Solutions Architect Professional, AWS DevOps Engineer Professional,
+AWS AI Practitioner, CKA, CKAD, CKS, Red Hat Certified Engineer (RHCE),
+Microsoft Azure Administrator. Full list of 70+ certifications at the end.
 
 Contact
 =======
 
-:Address: Sonnenblick 34, 36251 Bad Hersfeld, Germany
-:Website: https://dominik.wombacher.cc
-:Email: dominik@wombacher.cc
-:LinkedIn: `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_
-:Github: `wombelix <https://github.com/wombelix>`_
-:Languages: English (fluent), German (native)
+**Address:** Sonnenblick 34, 36251 Bad Hersfeld, Germany |
+**Website:** https://dominik.wombacher.cc
+
+**Email:** dominik@wombacher.cc |
+**LinkedIn:** `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_ |
+**Github:** `wombelix <https://github.com/wombelix>`_
 
 .. raw:: pdf
 
