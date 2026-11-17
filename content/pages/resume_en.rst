@@ -6,7 +6,7 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-11-17
+:modified: 2026-11-18
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
@@ -41,7 +41,7 @@ directly with customers and engineering teams.
 **I know cloud from the vendor side and from hands-on work.** At
 **AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
 architecture reviews and workshops for customers and partners. I build
-hands-on with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an
+with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an
 HA Rancher reference architecture on IONOS Cloud with
 **OpenTofu/Terraform**. I'm the original author of a **Kubernetes
 operator** for AWS AI chips on OpenShift.
