@@ -14,6 +14,15 @@ Resume: Dominik Wombacher
 :transid: resume
 :status: published
 
+**Solutions Architect | Cloud & Agentic AI | ex-AWS Partner SA**
+
+:Address: Sonnenblick 34, 36251 Bad Hersfeld, Germany
+:Website: https://dominik.wombacher.cc
+:Email: dominik@wombacher.cc
+:LinkedIn: `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_
+:Github: `wombelix <https://github.com/wombelix>`_
+:Languages: English (fluent), German (native)
+
 .. class:: no-pdf
 
 `Download my Resume as PDF <https://dominik.wombacher.cc/pdf/resume.pdf>`_.
@@ -169,16 +178,6 @@ Career Overview
   - **Lead Engineer Operations** | NTT | *Mar 2019 - Jul 2020*
 
   - **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
-
-Contact
-=======
-
-:Address: Sonnenblick 34, 36251 Bad Hersfeld, Germany
-:Website: https://dominik.wombacher.cc
-:Email: dominik@wombacher.cc
-:LinkedIn: `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_
-:Github: `wombelix <https://github.com/wombelix>`_
-:Languages: English (fluent), German (native)
 
 .. raw:: pdf
 
