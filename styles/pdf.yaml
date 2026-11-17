@@ -25,6 +25,8 @@ styles:
   title:
     spaceBefore: 0
     spaceAfter: 16
+  bullet-list:
+    spaceBefore: 0
   bullet-list-item:
     parent: bodytext
     spaceBefore: 2
