@@ -25,6 +25,9 @@ styles:
   title:
     spaceBefore: 0
     spaceAfter: 16
+  bullet-list-item:
+    parent: bodytext
+    spaceBefore: 2
   header:
     fontSize: 8
     alignment: TA_RIGHT
