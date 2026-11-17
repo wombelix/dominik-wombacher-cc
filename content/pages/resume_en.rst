@@ -18,11 +18,15 @@ Resume: Dominik Wombacher
 
 `Download my Resume as PDF <https://dominik.wombacher.cc/pdf/resume.pdf>`_.
 
+.. class:: no-pdf
+
 ----
 
 .. contents::
 	:local:
 	:class: no-pdf
+
+.. class:: no-pdf
 
 ----
 
