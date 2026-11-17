@@ -70,8 +70,8 @@ follow later in the resume.
 Key Skills
 ==========
 
-- **AI:** Agentic AI, AI coding assistants,
-  AI code review, LLM evaluations, MCP, RAG
+- **AI:** Agentic AI, AI coding agents (Claude Code),
+  AI code review, LLM evaluations (promptfoo), MCP, RAG
 - **Cloud & Containers:** AWS, Azure, Kubernetes, EKS, ECS, OpenShift,
   Rancher, Helm, Docker, Podman
 - **IaC & CI/CD:** OpenTofu/Terraform, CloudFormation, CDK, Ansible,
@@ -80,8 +80,8 @@ Key Skills
 - **Observability:** Grafana, Prometheus, OpenTelemetry
 - **Linux:** SLES, RHEL, Debian, Ubuntu, Rocky Linux, Alma Linux,
   OpenSUSE, FreeBSD
-- **Architecture & Delivery:** solution architecture, workshops,
-  public speaking, technical writing
+- **Architecture & Delivery:** Solution architecture, Workshops,
+  Public speaking, Technical writing
 - **Languages:** English (fluent), German (native)
 
 Key Certifications
