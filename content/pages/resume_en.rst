@@ -6,22 +6,13 @@ Resume: Dominik Wombacher
 #########################
 
 :date: 2021-02-19
-:modified: 2026-11-08
+:modified: 2026-11-17
 :description: Resume of Dominik Wombacher
 :slug: resume
 :author: Dominik Wombacher
 :lang: en
 :transid: resume
 :status: published
-
-**Solutions Architect | Cloud & Agentic AI | ex-AWS Partner SA**
-
-:Address: Sonnenblick 34, 36251 Bad Hersfeld, Germany
-:Website: https://dominik.wombacher.cc
-:Email: dominik@wombacher.cc
-:LinkedIn: `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_
-:Github: `wombelix <https://github.com/wombelix>`_
-:Languages: English (fluent), German (native)
 
 .. class:: no-pdf
 
@@ -101,6 +92,16 @@ Key Skills
 - **Architecture & Leadership:** solution design, architecture reviews,
   technical leadership, mentoring, workshop delivery, technical writing
 
+Contact
+=======
+
+:Address: Sonnenblick 34, 36251 Bad Hersfeld, Germany
+:Website: https://dominik.wombacher.cc
+:Email: dominik@wombacher.cc
+:LinkedIn: `dominik-wombacher <https://www.linkedin.com/in/dominik-wombacher/>`_
+:Github: `wombelix <https://github.com/wombelix>`_
+:Languages: English (fluent), German (native)
+
 .. raw:: pdf
 
   PageBreak laterPages
@@ -125,10 +126,12 @@ Career Overview
 Job History (Details)
 =====================
 
-Sr. Software Developer / Site Reliability Engineer (SRE) | Hetzner Cloud | May 2026 - Present
----------------------------------------------------------------------------------------------
+Sr. Software Developer / Site Reliability Engineer (SRE) | Hetzner Cloud
+------------------------------------------------------------------------
 
-Remote | Permanent | Cloud Computing
+May 2026 - Present | Remote | Permanent | Cloud Computing
+
+**Highlights:**
 
 - Built a reusable GitLab CI template and image for AI merge request
   reviews with Claude Code. Onboarded the first repository as a blueprint
@@ -153,10 +156,12 @@ Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC | AI: Claude Code, promptfo
 Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
 Languages: Go, Ruby, Python
 
-Solution Architect | SUSE | Nov 2025 - Feb 2026
------------------------------------------------
+Solution Architect | SUSE
+-------------------------
 
-Remote | Permanent | Enterprise Linux & Cloud Native Solutions
+Nov 2025 - Feb 2026 | Remote | Permanent | Enterprise Linux & Cloud Native Solutions
+
+**Highlights:**
 
 - Designed a reference architecture for high-availability Rancher on IONOS Cloud,
   automated with OpenTofu/Terraform and published on the SUSE blog
@@ -168,10 +173,16 @@ Remote | Permanent | Enterprise Linux & Cloud Native Solutions
 Virtualization (Harvester), SLES | Tools: OpenTofu, Terraform, Helm |
 Languages: TypeScript, Vue.js | Cloud: IONOS
 
-Sr. Partner Solutions Architect (SA III, L6) - Linux (SUSE & Red Hat) | Amazon Web Services (AWS) | Oct 2022 - Oct 2025
------------------------------------------------------------------------------------------------------------------------
+.. raw:: pdf
 
-Remote | Permanent | Cloud Computing
+  PageBreak
+
+Sr. Partner Solutions Architect | Amazon Web Services (AWS)
+-----------------------------------------------------------
+
+Oct 2022 - Oct 2025 | Remote | Permanent | Cloud Computing
+
+**Highlights:**
 
 - Collaborated globally with SUSE and Red Hat on co-sell activities and joint customer
   opportunities alongside AWS account teams and partner field teams
@@ -190,10 +201,12 @@ IAM, Route 53, VPC, Neuron, CDK, SDK | Kubernetes: OpenShift, K3s, RKE2, Rancher
 SUSE: Security (NeuVector), Manager/Uyuni, SLES 12/15 | Linux: RHEL 7-10, openSUSE |
 Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScript, Bash
 
-Principal Engineer & Head of Infrastructure Operations | NTT Germany AG & Co. KG | Aug 2020 - Sep 2022
-------------------------------------------------------------------------------------------------------
+Principal Engineer & Head of Infrastructure Operations | NTT Germany AG & Co. KG
+--------------------------------------------------------------------------------
 
-Remote | Permanent | Business Unit: MAN | Network & IT Services
+Aug 2020 - Sep 2022 | Remote | Permanent | Business Unit: MAN | Network & IT Services
+
+**Highlights:**
 
 - Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
 - Built automation solutions in Python, Ansible, and Java for provisioning and reporting
@@ -210,10 +223,12 @@ DevOps: Gitea, Jenkins, Docker, Kubernetes | Monitoring: Observium, Grafana |
 Security: CyberArk, Cisco ISE | SAP: HANA TDI |
 Languages: Python, Bash
 
-Lead Engineer Operations | NTT Germany AG & Co. KG (formerly Dimension Data) | Mar 2019 - Jul 2020
---------------------------------------------------------------------------------------------------
+Lead Engineer Operations | NTT Germany AG & Co. KG (formerly Dimension Data)
+----------------------------------------------------------------------------
 
-Bad Homburg, Hybrid | Permanent | Business Unit: MAN | Network & IT Services
+Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | Business Unit: MAN | Network & IT Services
+
+**Highlights:**
 
 - Built Universal API in Python as standardized wrapper across internal services
 - Developed patches and debugging solutions to stabilize large-scale SUSE Manager environment
@@ -229,10 +244,12 @@ Management: SUSE Manager/Uyuni, Red Hat Satellite, Ansible | CI/CD: Jenkins |
 Monitoring: Observium, Grafana | Backup: Commvault | Security: CyberArk, Cisco ISE,
 Active Directory | SAP: HANA TDI | Languages: Python, Bash, PowerShell
 
-Self-Employed / Company owner / Freelancer | Jan 2007 - Mar 2019
-----------------------------------------------------------------
+Self-Employed / Company owner / Freelancer
+------------------------------------------
 
-Company: various | Sector: various
+Jan 2007 - Mar 2019 | Company: various | Sector: various
+
+**Summary:**
 
 2nd / 3rd Level Support, ITIL / Operations, DevOps / Software Engineering,
 Virtualization / Storage, Datacenter / Hosting, IT Outsourcing, On-site Support,
@@ -250,28 +267,34 @@ Development: Git, Gitea, GitLab, GitHub, Pagure, Open Build Service, RPM Packagi
 Languages: Python, Bash, PowerShell, PHP, HTML/CSS, JavaScript, Go, C#, VB.Net, Java, Make |
 Tools: VIM, Screen/Tmux, Eclipse, VS Code/VSCodium, Remote Desktop
 
-System Administrator | IT-Service M+W Grossostheim GmbH | Jul 2006 - Jul 2007
------------------------------------------------------------------------------
+System Administrator | IT-Service M+W Grossostheim GmbH
+-------------------------------------------------------
 
-Grossostheim | IT & Telecommunication
+Jul 2006 - Jul 2007 | Grossostheim | IT & Telecommunication
+
+**Summary:**
 
 - 2nd Level Support
 - ITIL / Operations
 - IT Outsourcing
 
-Apprenticeship - IT Specialist, System Integration | IT-Service M+W Grossostheim GmbH | Aug 2003 - Jul 2006
------------------------------------------------------------------------------------------------------------
+Apprenticeship - IT Specialist, System Integration | IT-Service M+W Grossostheim GmbH
+-------------------------------------------------------------------------------------
 
-Grossostheim | IT & Telecommunication
+Aug 2003 - Jul 2006 | Grossostheim | IT & Telecommunication
+
+**Summary:**
 
 - 1st / 2nd Level Support
 - End-User Helpdesk
 - On-site Support
 
-Support Engineer | Prosol Spraytechnik GmbH | Jan 2002 - Jul 2003
------------------------------------------------------------------
+Support Engineer | Prosol Spraytechnik GmbH
+-------------------------------------------
 
-Kleinostheim | Aerosol manufacturing
+Jan 2002 - Jul 2003 | Kleinostheim | Aerosol manufacturing
+
+**Summary:**
 
 - 1st Level Support
 - End-User Helpdesk
