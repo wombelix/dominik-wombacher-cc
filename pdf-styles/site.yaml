@@ -8,7 +8,23 @@ pageSetup:
   margin-bottom: 1cm
   margin-left: 1.5cm
   margin-right: 1.5cm
+  firstTemplate: firstPage
+pageTemplates:
+  # No header on the first page, a document switches with PageBreak laterPages
+  firstPage:
+    frames:
+    - [0%, 0%, 100%, 100%]
+    showFooter: true
+    showHeader: false
+  laterPages:
+    frames:
+    - [0%, 0%, 100%, 100%]
+    showFooter: true
+    showHeader: true
 styles:
+  header:
+    fontSize: 8
+    alignment: TA_RIGHT
   footer:
     fontSize: 8
   footer-left:

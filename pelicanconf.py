@@ -115,6 +115,7 @@ PDF_STRIP_METADATA = True
 PDF_STYLE_PATH = "pdf-styles"
 PDF_STYLE = "site"
 PDF_DATE_FORMAT = "%Y-%m-%d"
+PDF_HEADER = "###Title###"
 PDF_FOOTER = """
 .. class:: footer-table
 
