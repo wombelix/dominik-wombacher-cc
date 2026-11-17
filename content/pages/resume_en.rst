@@ -80,90 +80,29 @@ years I was a maintainer of Fedora's former git forge.
 **70+ certifications** across AWS, Kubernetes, Red Hat, SUSE and Azure,
 including AWS Solutions Architect Professional, CKA, CKAD and CKS.
 
-.. raw:: pdf
-
-  PageBreak laterPages
-
 Key Skills
 ==========
 
-.. list-table::
-   :width: 100%
-   :widths: 33 33 33
-   :header-rows: 1
+- **AI:** AI-assisted engineering, AI coding agents (Claude Code, Cursor,
+  GitHub Copilot, Kiro), AI code review, LLM evaluations (promptfoo),
+  Model Context Protocol (MCP)
+- **Cloud:** Amazon Web Services (AWS), Microsoft Azure, Hetzner Cloud,
+  IONOS Cloud
+- **Containers & Kubernetes:** Kubernetes (k8s), EKS, OpenShift, Rancher,
+  K3s, RKE2, Helm, Docker, Podman
+- **Infrastructure as Code & Automation:** OpenTofu/Terraform, AWS
+  CloudFormation, AWS CDK, Pulumi, Ansible, AWX/AAP, event-driven automation
+- **CI/CD & GitOps:** GitHub Actions, GitLab CI/CD, AWS CodePipeline, Flux
+- **Programming:** Go, Python, Ruby on Rails, TypeScript, Bash
+- **Observability:** Grafana, Prometheus, OpenTelemetry, Fluent Bit
+- **Operating Systems:** SUSE (SLES, openSUSE), Red Hat (RHEL, Fedora),
+  Debian, Ubuntu, FreeBSD
+- **Architecture & Leadership:** solution design, architecture reviews,
+  technical leadership, mentoring, workshop delivery, technical writing
 
-   * - AI / ML
-     -
-     -
-   * - AI-assisted Engineering
-     - Amazon Bedrock
-     - Model Context Protocol (MCP)
-   * - Claude Code
-     - LLM Evaluations (promptfoo)
-     - AI Code Review
+.. raw:: pdf
 
-.. list-table::
-   :width: 100%
-   :widths: 33 33 33
-   :header-rows: 1
-
-   * - Programming
-     - GitOps and CI/CD
-     - Container & Orchestration
-   * - Go (Golang)
-     - GitHub Actions
-     - Kubernetes (k8s)
-   * - Python
-     - GitLab CI/CD
-     - EKS / K3s / RKE2
-   * - Ruby / Ruby on Rails
-     - Flux
-     - OpenShift
-   * - Bash / Shell
-     - AWS CodePipeline
-     - Docker / Podman
-   * - TypeScript
-     - Helm
-     - Rancher
-
-.. list-table::
-   :width: 100%
-   :widths: 33 33 33
-   :header-rows: 1
-
-   * - Cloud
-     - Automation
-     - Infrastructure as Code (IaC)
-   * - Amazon Web Services (AWS)
-     - Ansible
-     - OpenTofu / Terraform
-   * - Microsoft Azure
-     - AWX / AAP
-     - AWS CloudFormation and CDK
-   * - Hetzner Cloud
-     - Event-driven Automation
-     - Pulumi
-
-.. list-table::
-   :width: 100%
-   :widths: 33 33 33
-   :header-rows: 1
-
-   * - Operating Systems
-     - Observability
-     - Architecture & Leadership
-   * - SUSE (SLES, openSUSE)
-     - Grafana
-     - Technical Architecture
-   * - Red Hat (RHEL, Fedora)
-     - Prometheus
-     - Mentorship
-   * - Debian / Ubuntu
-     - OpenTelemetry
-     - Technical Writing
-   * - FreeBSD / Unix
-     - Fluent Bit
-     - Workshop Delivery
+  PageBreak laterPages
 
 Career Overview
 ===============
