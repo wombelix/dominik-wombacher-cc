@@ -30,6 +30,10 @@ styles:
   bullet-list-item:
     parent: bodytext
     spaceBefore: 2
+  heading1:
+    parent: heading
+    fontSize: 175%
+    spaceBefore: 9
   # Job titles in the resume, smaller than the section headings
   heading2:
     parent: heading
