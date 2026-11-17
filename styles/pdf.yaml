@@ -22,6 +22,9 @@ pageTemplates:
     showFooter: true
     showHeader: true
 styles:
+  title:
+    spaceBefore: 0
+    spaceAfter: 16
   header:
     fontSize: 8
     alignment: TA_RIGHT
