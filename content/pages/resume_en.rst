@@ -144,10 +144,9 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
 - Drafted the architecture for an inventory service with a caching layer
   to replace a static Ansible inventory and two in-house services
 
-**Technologies:** Linux: Ubuntu, Fedora, Debian, Alma Linux, Rocky Linux, openSUSE Leap |
-Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC | AI: Claude Code, promptfoo, GLM |
-Observability: Grafana, Prometheus, Alertmanager, OpenTelemetry, Jaeger, Sentry, OpenSearch, Zabbix |
-Languages: Go, Ruby, Python
+**Technologies:** AI: Claude Code, promptfoo, GLM | Languages: Go, Ruby on Rails, Python |
+Tools: GitLab CI/CD, Flux, Kubernetes, Ansible, gRPC |
+Observability: Prometheus, Grafana, OpenTelemetry, Jaeger
 
 Solution Architect | SUSE
 -------------------------
