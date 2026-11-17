@@ -126,21 +126,23 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
 
 **Highlights:**
 
-- Built a reusable GitLab CI template and image for AI merge request
-  reviews with Claude Code. Onboarded the first repository as a blueprint
-  for other teams
-- Built an LLM evaluation with promptfoo to measure review quality:
-  repeated runs of reference merge requests against GLM-5.3-Flash with
-  Claude Opus as judge
+- Built AI merge request reviews with Claude Code as a reusable GitLab CI
+  template. The first use case checks that the OpenTofu plan matches the
+  change and flags unrelated changes or deletions
+- Tuned the AI review with promptfoo LLM evaluations (3 to 11 cases,
+  Claude Opus as judge). Raised the pass rate from ~30% to over 95% and
+  chose GLM-5.3-Flash with low effort over Qwen
 - Forked and modernized an end-of-life Rails admin application: removed
-  unused parts, upgraded gems, applied security fixes, extended tests
+  5000+ lines of unused code, upgraded dependencies, applied security fixes,
+  raised test coverage from 40% to ~75%
 - Set up Claude Code for the modernization with project rules, skills and
   sub-agents that separate test writing from implementation
-- Improved CI/CD, image builds and Flux deployments across the team's
-  tool repositories
-- Designed exclusive event claiming for the incident automation. It enables
-  deterministic remediation such as automatic host evacuation on hardware
-  faults
+- Improved the central CI templates and image builds used by dozens of
+  repositories. Added shared pre-commit hooks with a CI step, so local and
+  pipeline checks stay the same
+- Extended the incident automation so each event can trigger its own
+  actions, for example label and evacuate a host on a missing DIMM. The
+  reference implementation enables many new automated remediations
 - Drafted the architecture for an inventory service with a caching layer
   to replace a static Ansible inventory and two in-house services
 
