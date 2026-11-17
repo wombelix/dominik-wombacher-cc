@@ -136,10 +136,10 @@ May 2026 - Present | Remote | Permanent | Cloud Computing
   Claude Opus as judge
 - Forked and modernized an end-of-life Rails admin application: removed
   unused parts, upgraded gems, applied security fixes, extended tests
-- Improved CI/CD, image builds and Flux deployments across the team's
-  tool repositories
 - Set up Claude Code for the modernization with project rules, skills and
   sub-agents that separate test writing from implementation
+- Improved CI/CD, image builds and Flux deployments across the team's
+  tool repositories
 - Designed exclusive event claiming for the incident automation. It enables
   deterministic remediation such as automatic host evacuation on hardware
   faults
