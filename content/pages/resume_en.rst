@@ -62,8 +62,7 @@ application my team relies on.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks**
 at conferences like SUSECON and Red Hat Summit Connect and in webinars.
-I create reusable workshops, demos and blog posts. My personal projects
-are public, from IaC to Terraform providers and CLI tools. I'm the original
+I create reusable workshops, demos and blog posts. I'm the original
 author of two AWS Labs projects and packaged AWS tools for Fedora and EPEL.
 I always contribute upstream and maintained Fedora's former git forge for almost
 three years. My open source work, talks and blog posts are listed at the
