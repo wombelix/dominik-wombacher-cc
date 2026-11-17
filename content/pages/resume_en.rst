@@ -246,50 +246,20 @@ Jan 2007 - Mar 2019 | Company: various | Sector: various
 Virtualization / Storage, Datacenter / Hosting, IT Outsourcing, On-site Support,
 Consulting, Project Management, People Management
 
-**Technologies:** Operating Systems: openSUSE (42, Leap 15, Tumbleweed), FreeBSD 12, Debian 7-10,
-Ubuntu 16.04/18.04, CentOS 7, Oracle Linux 7/8, RHEL 7/8, Windows Server 2000-2016,
-Windows 2000-10 | Virtualization: Proxmox, KVM, VMware vSphere, Hyper-V, FreeBSD Jails, LXC |
-Containers: Docker, Podman, Kubernetes (k8s/k3s), OCI Images | Databases: MySQL/MariaDB,
-PostgreSQL, SQLite, Microsoft SQL | Backup/Monitoring: Bareos, Icinga, Check_MK, MailStore |
-Networking: Wireguard, IPSec, OpenVPN, DHCP, DNS (Bind, PowerDNS) | Config Management: Ansible,
-Puppet/Foreman | High Availability: DRBD, Pacemaker, Corosync, Stratus everRun |
-Business Apps: Exchange 2000-2013, OTRS, OPSI, Securepoint UTM, JTL Wawi, Lexware, Datev |
-Development: Git, Gitea, GitLab, GitHub, Pagure, Open Build Service, RPM Packaging, FreeBSD Ports |
-Languages: Python, Bash, PowerShell, PHP, HTML/CSS, JavaScript, Go, C#, VB.Net, Java, Make |
-Tools: VIM, Screen/Tmux, Eclipse, VS Code/VSCodium, Remote Desktop
-
 System Administrator | IT-Service M+W Grossostheim GmbH
 -------------------------------------------------------
 
 Jul 2006 - Jul 2007 | Grossostheim | IT & Telecommunication
-
-**Summary:**
-
-- 2nd Level Support
-- ITIL / Operations
-- IT Outsourcing
 
 Apprenticeship - IT Specialist, System Integration | IT-Service M+W Grossostheim GmbH
 -------------------------------------------------------------------------------------
 
 Aug 2003 - Jul 2006 | Grossostheim | IT & Telecommunication
 
-**Summary:**
-
-- 1st / 2nd Level Support
-- End-User Helpdesk
-- On-site Support
-
 Support Engineer | Prosol Spraytechnik GmbH
 -------------------------------------------
 
 Jan 2002 - Jul 2003 | Kleinostheim | Aerosol manufacturing
-
-**Summary:**
-
-- 1st Level Support
-- End-User Helpdesk
-- On-site Support
 
 .. raw:: pdf
 
