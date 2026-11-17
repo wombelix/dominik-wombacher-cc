@@ -1,0 +1,5 @@
+version = 1
+SPDX-PackageName = "dominik-wombacher-cc"
+SPDX-PackageSupplier = "Dominik Wombacher <dominik@wombacher.cc>"
+SPDX-PackageDownloadLocation = "https://github.com/wombelix/dominik-wombacher-cc"
+annotations = []
