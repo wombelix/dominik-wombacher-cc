@@ -62,12 +62,12 @@ from project plan to deployment.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks
 and webinars** at conferences like SUSECON and Red Hat Summit Connect.
-I create reusable assets like workshops, demos and blog posts. Everything
-I build on my own is public, from infrastructure as code to Terraform
-providers and CLI tools. I'm the original author of two AWS Labs projects,
-contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
-years I was a maintainer of Fedora's former git forge.
-Talks and 70+ certifications at the end.
+I create reusable workshops, demos and blog posts. Everything I build on
+my own is public, from IaC to Terraform providers and CLI tools. I'm the
+original author of two AWS Labs projects, contribute upstream and packaged
+AWS tools for Fedora and EPEL. I maintained Fedora's former git forge for
+almost three years. Open source, talks and 70+ certifications are listed at
+the end of the resume.
 
 Key Skills
 ==========
