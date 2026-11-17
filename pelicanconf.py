@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-
 # SPDX-FileCopyrightText: 2023 Dominik Wombacher <dominik@wombacher.cc>
 #
 # SPDX-License-Identifier: CC0-1.0
@@ -128,7 +126,9 @@ from datetime import datetime
 
 
 def filter_strptime(datestring, formatin, formatout):
-    return datetime.strftime(datetime.strptime(datestring, formatin), formatout)
+    # Only reformats a date string, a timezone is not needed
+    parsed = datetime.strptime(datestring, formatin)  # noqa: DTZ007
+    return datetime.strftime(parsed, formatout)
 
 
 JINJA_FILTERS = {
