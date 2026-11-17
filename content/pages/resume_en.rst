@@ -42,9 +42,10 @@ customers and in engineering teams.
 **I turn complex requirements into architectures and build them.** At
 **AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
 architecture reviews and workshops for customers and partners. I build
-hands-on with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an HA Rancher reference
-architecture on IONOS Cloud with **OpenTofu/Terraform**. I'm the original
-author of a **Kubernetes operator** for AWS AI chips on OpenShift.
+hands-on with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an
+HA Rancher reference architecture on IONOS Cloud with
+**OpenTofu/Terraform**. I'm the original author of a **Kubernetes
+operator** for AWS AI chips on OpenShift.
 
 **AI has been part of my daily work for over two years.** I build workflows
 around **AI coding agents** with project rules, skills and separate agents
@@ -66,12 +67,12 @@ I build on my own is public, from infrastructure as code to Terraform
 providers and CLI tools. I'm the original author of two AWS Labs projects,
 contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
 years I was a maintainer of Fedora's former git forge.
-All details and certifications at the end.
+Talks and 70+ certifications at the end.
 
 Key Skills
 ==========
 
-- **AI:** Agentic AI, AI Coding assistants,
+- **AI:** Agentic AI, AI coding assistants,
   AI code review, LLM evaluations, MCP, RAG
 - **Cloud & Containers:** AWS, Azure, Kubernetes, EKS, OpenShift, Rancher, Helm
 - **IaC & CI/CD:** OpenTofu/Terraform, CloudFormation, CDK, Ansible,
@@ -88,7 +89,7 @@ Key Certifications
 
 AWS Solutions Architect Professional, AWS DevOps Engineer Professional,
 AWS AI Practitioner, CKA, CKAD, CKS, Red Hat Certified Engineer (RHCE),
-Microsoft Azure Administrator. Full list of 70+ certifications at the end.
+Microsoft Azure Administrator.
 
 Career Overview
 ===============
