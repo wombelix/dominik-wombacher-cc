@@ -35,58 +35,40 @@ Summary
 =======
 
 **I'm an architect and engineer with 20+ years from datacenter operations
-to cloud and AI.** I can take a solution from the first design to a working
-implementation. I'm as comfortable in front
-of customers as I am inside engineering teams.
+to cloud and AI.** I take solutions from the first design to a working
+implementation, in front of customers and inside engineering teams.
 
-**I turn complex requirements into architectures and build them.** At
-**AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
-architecture reviews and workshops for customers and partners. I build
-hands-on, for example with infrastructure as code, Kubernetes, **Go** and
-**Python**. At SUSE I built a high-availability Rancher reference
-architecture on IONOS Cloud with **OpenTofu/Terraform**. I'm the original
-author of a **Kubernetes operator** for AWS AI chips on OpenShift.
+**I turn complex requirements into architectures and build them.** As
+Sr. Partner Solutions Architect at **AWS** I ran architecture reviews and
+workshops with SUSE, Red Hat and their customers. I'm the original author
+of a **Kubernetes operator** for AWS AI chips on OpenShift.
 
-**AI has been part of my daily work for over two years.** I build workflows
-around **AI coding agents** with project rules, reusable skills and
-separate agents for tests and implementation. At Hetzner Cloud I built
-**AI code reviews** in GitLab CI as a blueprint for other teams. I measure
-the quality of such workflows with **LLM evaluations**.
+**AI has been part of my daily work for over two years.** I build
+workflows around **AI coding agents** and measure their quality with
+**LLM evaluations**. At Hetzner Cloud I built **AI code reviews** in
+GitLab CI as a blueprint for other teams.
 
-**I lead teams and take ownership.** At NTT I led **~15 engineers** in
-Germany and Czech Republic. I owned **1000+ Linux systems**, the datacenter
-infrastructure in two locations and its budget. I moved the team toward
-automation and grew its skills to bring externally bought services in-house.
-At Hetzner Cloud I lead the modernization of a large legacy application end
-to end, from project plan to deployment.
+**I lead teams and take ownership.** At NTT I led **~15 engineers** and
+owned **1000+ Linux systems** in two datacenters, including the budget.
+At Hetzner Cloud I lead the modernization of a large legacy application
+end to end.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks
-and webinars** at conferences like SUSECON and Red Hat Summit Connect.
-I create reusable assets like workshops, demos and blog posts. Everything
-I build on my own is public, from infrastructure as code to Terraform
-providers and CLI tools. I'm the original author of two AWS Labs projects,
-contribute upstream and packaged AWS tools for Fedora and EPEL. For almost three
-years I was a maintainer of Fedora's former git forge.
-Open source work, talks, blog posts and all certifications follow after the
-professional experience.
+and webinars**, built workshops and demos and I'm the original author of
+two AWS Labs projects. Open source work, talks and all certifications
+follow after the professional experience.
 
 Key Skills
 ==========
 
-- **AI:** AI-assisted engineering, AI coding agents (Claude Code, Cursor,
-  GitHub Copilot, Kiro), AI code review, LLM evaluations (promptfoo),
-  Model Context Protocol (MCP)
-- **Cloud:** Amazon Web Services (AWS), Microsoft Azure, Hetzner Cloud,
-  IONOS Cloud
-- **Containers:** Kubernetes, EKS, ECS, OpenShift, Rancher,
-  Helm, Docker, Podman
-- **Infrastructure as Code & Automation:** OpenTofu/Terraform, AWS
-  CloudFormation, AWS CDK, Pulumi, Ansible, AWX/AAP, event-driven automation
-- **CI/CD & GitOps:** GitHub Actions, GitLab CI/CD, AWS CodePipeline, Flux
+- **AI:** Agentic AI, AI Coding assistants,
+  AI code review, LLM evaluations, MCP, RAG
+- **Cloud & Containers:** AWS, Azure, Kubernetes, EKS, OpenShift, Rancher, Helm
+- **IaC & CI/CD:** OpenTofu/Terraform, CloudFormation, CDK, Ansible,
+  GitHub Actions, GitLab CI/CD, Flux
 - **Programming:** Go, Python, Ruby on Rails, TypeScript, Bash
-- **Observability:** Grafana, Prometheus, OpenTelemetry, Fluent Bit
-- **Operating Systems:** SUSE (SLES, openSUSE), Red Hat (RHEL, Fedora),
-  Debian, Ubuntu, FreeBSD
+- **Observability:** Grafana, Prometheus, OpenTelemetry
+- **Linux:** SUSE, Red Hat, Debian, Ubuntu
 - **Architecture & Delivery:** solution architecture, workshops,
   public speaking, technical writing
 - **Languages:** English (fluent), German (native)
@@ -97,6 +79,17 @@ Key Certifications
 AWS Solutions Architect Professional, AWS DevOps Engineer Professional,
 AWS AI Practitioner, CKA, CKAD, CKS, Red Hat Certified Engineer (RHCE),
 Microsoft Azure Administrator. Full list of 70+ certifications at the end.
+
+Career Overview
+===============
+
+- **Sr. Software Developer / Site Reliability Engineer (SRE)** | Hetzner Cloud | *May 2026 - Present*
+- **Career break (Full-time parenting)** | *Mar 2026 - Apr 2026*
+- **Solution Architect** | SUSE | *Nov 2025 - Feb 2026*
+- **Sr. Partner Solutions Architect** | Amazon Web Services (AWS) | *Oct 2022 - Oct 2025*
+- **Principal Engineer & Head of Infrastructure Operations** | NTT | *Aug 2020 - Sep 2022*
+- **Lead Engineer Operations** | NTT | *Mar 2019 - Jul 2020*
+- **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
 
 Contact
 =======
@@ -111,23 +104,6 @@ Contact
 .. raw:: pdf
 
   PageBreak laterPages
-
-Career Overview
-===============
-
-  - **Sr. Software Developer / Site Reliability Engineer (SRE)** | Hetzner Cloud | *May 2026 - Present*
-
-  - **Career break (Full-time parenting)** | *Mar 2026 - Apr 2026*
-
-  - **Solution Architect** | SUSE | *Nov 2025 - Feb 2026*
-
-  - **Sr. Partner Solutions Architect (SA III, L6)** | Amazon Web Services (AWS) | *Oct 2022 - Oct 2025*
-
-  - **Principal Engineer & Head of Infrastructure Operations** | NTT | *Aug 2020 - Sep 2022*
-
-  - **Lead Engineer Operations** | NTT | *Mar 2019 - Jul 2020*
-
-  - **Owner / Self-employed** | Wombacher.IT | *Jan 2007 - Mar 2019*
 
 Professional Experience
 =======================
