@@ -60,26 +60,28 @@ automation and grew its skills to bring externally bought services in-house.
 At Hetzner Cloud I lead the modernization of a large legacy application
 from project plan to deployment.
 
-**I believe in open source and in sharing knowledge.** I gave **10+ talks
-and webinars** at conferences like SUSECON and Red Hat Summit Connect.
-I create reusable workshops, demos and blog posts. Everything I build on
-my own is public, from IaC to Terraform providers and CLI tools. I'm the
-original author of two AWS Labs projects, contribute upstream and packaged
-AWS tools for Fedora and EPEL. I maintained Fedora's former git forge for
-almost three years. Open source, talks and 70+ certifications are listed at
-the end of the resume.
+**I believe in open source and in sharing knowledge.** I gave **10+ talks**
+at conferences like SUSECON and Red Hat Summit Connect and in webinars.
+I create reusable workshops, demos and blog posts. My personal projects
+are public, from IaC to Terraform providers and CLI tools. I'm the original
+author of two AWS Labs projects and packaged AWS tools for Fedora and EPEL.
+I always contribute upstream and maintained Fedora's former git forge for almost
+three years. My open source work, talks and blog posts are listed at the
+end of the resume.
 
 Key Skills
 ==========
 
 - **AI:** Agentic AI, AI coding assistants,
   AI code review, LLM evaluations, MCP, RAG
-- **Cloud & Containers:** AWS, Azure, Kubernetes, EKS, OpenShift, Rancher, Helm
+- **Cloud & Containers:** AWS, Azure, Kubernetes, EKS, ECS, OpenShift,
+  Rancher, Helm, Docker, Podman
 - **IaC & CI/CD:** OpenTofu/Terraform, CloudFormation, CDK, Ansible,
   GitHub Actions, GitLab CI/CD, Flux
 - **Programming:** Go, Python, Ruby on Rails, TypeScript, Bash
 - **Observability:** Grafana, Prometheus, OpenTelemetry
-- **Linux:** SUSE, Red Hat, Debian, Ubuntu
+- **Linux:** SLES, RHEL, Debian, Ubuntu, Rocky Linux, Alma Linux,
+  OpenSUSE, FreeBSD
 - **Architecture & Delivery:** solution architecture, workshops,
   public speaking, technical writing
 - **Languages:** English (fluent), German (native)
@@ -89,7 +91,7 @@ Key Certifications
 
 AWS Solutions Architect Professional, AWS DevOps Engineer Professional,
 AWS AI Practitioner, CKA, CKAD, CKS, Red Hat Certified Engineer (RHCE),
-Microsoft Azure Administrator.
+Microsoft Azure Administrator. Full list at the end of the resume.
 
 Career Overview
 ===============
