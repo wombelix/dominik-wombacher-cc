@@ -35,7 +35,7 @@ Summary
 =======
 
 **I'm a Solutions Architect and engineer focused on cloud and AI, with
-20+ years experience in IT.** I design and build solutions, working
+20+ years of experience in IT.** I design and build solutions, working
 directly with customers and engineering teams.
 
 **I know cloud from the vendor side and from hands-on work.** At
