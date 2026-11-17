@@ -14,12 +14,15 @@ Resume: Dominik Wombacher
 :transid: resume
 :status: published
 
+.. class:: no-pdf
+
 `Download my Resume as PDF <https://dominik.wombacher.cc/pdf/resume.pdf>`_.
 
 ----
 
 .. contents::
 	:local:
+	:class: no-pdf
 
 ----
 
