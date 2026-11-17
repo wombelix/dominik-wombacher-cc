@@ -38,7 +38,7 @@ Summary
 20+ years experience in IT.** I design and build solutions, working
 directly with customers and engineering teams.
 
-**I turn complex requirements into architectures and build them.** At
+**I know cloud from the vendor side and from hands-on work.** At
 **AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
 architecture reviews and workshops for customers and partners. I build
 hands-on with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an
