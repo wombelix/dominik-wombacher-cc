@@ -165,10 +165,6 @@ Nov 2025 - Feb 2026 | Remote | Permanent | Enterprise Linux & Cloud Native Solut
 Virtualization (Harvester), SLES | Tools: OpenTofu, Terraform, Helm |
 Languages: TypeScript, Vue.js | Cloud: IONOS
 
-.. raw:: pdf
-
-  PageBreak
-
 Sr. Partner Solutions Architect | Amazon Web Services (AWS)
 -----------------------------------------------------------
 
@@ -181,10 +177,9 @@ Oct 2022 - Oct 2025 | Remote | Permanent | Cloud Computing
 - Supported customers through architecture reviews, workshops, and hands-on troubleshooting
 - Built reusable workshop content and reference architectures for AWS and partner field teams
 - Engaged with AWS product teams to share customer feedback and partner requirements
-- Built automated CI/CD pipeline for AWS Neuron kernel module container images on OpenShift,
-  including the initial Neuron Operator in Go
-- Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service, packaged as
-  Helm chart and released as open source
+- Built CI/CD for AWS Neuron kernel module images on OpenShift
+  and the Neuron Operator in Go
+- Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service
 - Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
 - Presented at SUSECON, openSUSE Conference, Red Hat Summit Connect and KubeCon booths
 
@@ -192,6 +187,10 @@ Oct 2022 - Oct 2025 | Remote | Permanent | Cloud Computing
 IAM, Route 53, VPC, Neuron, CDK, SDK | Kubernetes: OpenShift, K3s, RKE2, Rancher |
 SUSE: Security (NeuVector), Manager/Uyuni, SLES 12/15 | Linux: RHEL 7-10, openSUSE |
 Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScript, Bash
+
+.. raw:: pdf
+
+  PageBreak
 
 Principal Engineer & Head of Infrastructure Operations | NTT Germany AG & Co. KG
 --------------------------------------------------------------------------------
