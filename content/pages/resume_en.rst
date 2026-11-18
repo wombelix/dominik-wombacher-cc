@@ -228,9 +228,9 @@ Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
   turned multi-step SUSE Manager workflows into single calls
 - Built a server provisioning workflow that replaced email: grew from
   scripts to SharePoint workflows to an in-house web app driving Jenkins
-- Moved storage decommissioning from L3 to 24/7 L1 with an Ansible tool
-  that prepared offline, delete and restore commands per server
-- on-call and last escalation contact, for example traced crashing
+- Moved storage decommissioning from L3 to 24/7 L1 with an Ansible tool,
+  saving L3 engineers hours per cancelled server
+- On-call and last escalation contact, for example traced crashing
   SAP databases to an NFS lock on NetApp
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster, SnapManager) |
