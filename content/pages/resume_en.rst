@@ -49,13 +49,13 @@ operator** for AWS AI chips on OpenShift.
 **AI has been part of my daily work for over two years.** I build workflows
 around **AI coding agents** with project rules, skills and separate agents
 for tests and implementation. At Hetzner Cloud I built
-**AI code reviews** in GitLab CI as a blueprint for other teams. I measure
+**AI code reviews** in GitLab CI as a reusable blueprint. I measure
 the quality of such workflows with **LLM evaluations**.
 
 **I lead teams and take ownership.** At NTT I led **~15 engineers** in
-Germany and Czech Republic. I owned **1000+ Linux systems**, the datacenter
-infrastructure in two locations and its budget. I moved the team toward
-automation and grew its skills to bring externally bought services in-house.
+Germany and Czech Republic. I owned **1000+ systems**, the datacenter stack
+in two locations and its budget. I moved the team toward automation and grew
+its skills to bring externally bought services in-house, saving **€500k+ per year**.
 At Hetzner Cloud I proposed and built a modernized fork of an end-of-life
 application my team relies on.
 
