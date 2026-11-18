@@ -222,7 +222,6 @@ Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
 
 **Highlights:**
 
-- Technical lead of the operations team
 - Stabilized a crashing SUSE Manager for 1000+ systems by tracing errors
   through Java and Salt and proposing patches. SUSE fixed them upstream
 - Built a Python API that consolidated CMDB data from several sources and
@@ -231,11 +230,11 @@ Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
   scripts to SharePoint workflows to an in-house web app driving Jenkins
 - Moved storage decommissioning from L3 to 24/7 L1 with an Ansible tool
   that prepared offline, delete and restore commands per server
-- 24/7 on-call and last escalation contact, for example traced crashing
-  SAP databases to an undocumented NFS lock on NetApp
+- on-call and last escalation contact, for example traced crashing
+  SAP databases to an NFS lock on NetApp
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster, SnapManager) |
-Networking: Cisco (UCS, Nexus, Catalyst, MDS, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
+Networking: Cisco, F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
 Linux: SLES 12/15, RHEL 7, Oracle Linux 7 | Windows: Server 2012 R2/2016 |
 Management: SUSE Manager/Uyuni, Red Hat Satellite, Ansible | CI/CD: Jenkins |
 Monitoring: Observium, Grafana | Backup: Commvault | Security: CyberArk, Cisco ISE,
