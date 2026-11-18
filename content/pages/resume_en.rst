@@ -44,18 +44,18 @@ problems** and keep going until I solve them.
 **architecture reviews and workshops** for customers and partners. I'm the
 original author of a **Kubernetes operator** for AWS AI chips on OpenShift.
 At SUSE I built an HA Rancher **reference architecture** on IONOS Cloud
-with OpenTofu/Terraform. I build with IaC, Kubernetes, Go and Python.
+with OpenTofu/Terraform.
 
 **AI has been part of my daily work for over two years.** I build workflows
 around **AI coding agents** with project rules, skills and separate agents
 for tests and implementation. At Hetzner Cloud I built
-**AI code reviews** in GitLab CI as a reusable blueprint. I measure
+**AI code reviews** in GitLab CI. I measure
 the quality of such workflows with **LLM evaluations**.
 
 **I lead teams and take ownership.** At NTT I led **~15 engineers** in
 Germany and the Czech Republic. I owned **1000+ systems**, the datacenter stack
 in two locations and its budget. I moved the team toward automation and grew
-its skills to bring externally bought services in-house, **saving a mid
+its skills to bring outsourced services in-house, **saving a mid
 six-figure sum per year**.
 At Hetzner Cloud I proposed and built a modernized fork of an end-of-life
 application my team relies on.
@@ -286,7 +286,7 @@ My `GitHub Profile <https://github.com/wombelix>`_ provides more activity insigh
   Maintained and contributed to AWS-related packages, adopting orphaned
   and creating new packages, backporting patches and ensuring compatibility.
 
-- Personal platform as code: `AWS Organization <https://github.com/wombelix/infra-aws-org>`_,
+- Personal platform as code examples: `AWS Organization <https://github.com/wombelix/infra-aws-org>`_,
   `k3s with Flux <https://github.com/wombelix/k8s-mgmt>`_ and
   `git repositories <https://github.com/wombelix/git-repo-mgmt>`_ managed with
   CloudFormation, Ansible and OpenTofu
