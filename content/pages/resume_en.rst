@@ -169,15 +169,15 @@ Oct 2022 - Oct 2025 | Remote | Permanent | Cloud Computing
 
 **Highlights:**
 
-- Collaborated globally with SUSE and Red Hat on co-sell activities and joint customer
-  opportunities alongside AWS account teams and partner field teams
-- Supported customers through architecture reviews, workshops, and hands-on troubleshooting
+- Supported customers through architecture reviews, workshops and hands-on troubleshooting
+- Built an operator in Go and the kernel module CI/CD to run AWS AI chips
+  (Neuron) on OpenShift
+- Enabled SUSE and Red Hat as global alliance partners on co-sell and
+  worked with AWS account teams on joint customers
 - Built reusable workshop content and reference architectures for AWS and partner field teams
-- Engaged with AWS product teams to share customer feedback and partner requirements
-- Built CI/CD for AWS Neuron kernel module images on OpenShift
-  and the Neuron Operator in Go
-- Wrote Fluent Bit output plugin in Go for AWS CloudTrail Data Service
-- Built infrastructure automation with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
+- Wrote a Fluent Bit output plugin in Go for AWS CloudTrail Lake
+- Automated infrastructure with AWS CloudFormation, AWS CDK and OpenTofu/Terraform
+- Shared customer feedback and partner requirements with AWS product teams
 - Presented at SUSECON, openSUSE Conference, Red Hat Summit Connect and KubeCon booths
 
 **Technologies:** AWS: EC2, EBS, EFS, ALB, NLB, EKS, ECS, ROSA, CloudFormation, Lambda, API Gateway,
