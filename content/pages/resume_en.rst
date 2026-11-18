@@ -152,11 +152,11 @@ Nov 2025 - Feb 2026 | Remote | Permanent | Enterprise Linux & Cloud Native Solut
 
 **Highlights:**
 
-- Designed a reference architecture for high-availability Rancher on IONOS Cloud,
-  automated with OpenTofu/Terraform and published on the SUSE blog
-- Worked with DACH region customers and partners as part of account teams
-- Developed VM Import UI feature for Harvester using TypeScript/Vue.js and contributed
-  it upstream to harvester-ui-extension project
+- Designed and built a reference architecture for high-availability Rancher
+  on IONOS Cloud with OpenTofu/Terraform, published on the SUSE blog
+- Supported DACH account teams with customer calls and technical answers
+- Developed a VM Import UI feature for Harvester in TypeScript/Vue.js and
+  contributed it upstream to the harvester-ui-extension project
 
 **Technologies:** Kubernetes: RKE2, K3s, Rancher | SUSE: Security (NeuVector),
 Virtualization (Harvester), SLES | Tools: OpenTofu, Terraform, Helm |
