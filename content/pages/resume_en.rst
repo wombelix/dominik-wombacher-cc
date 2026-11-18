@@ -222,12 +222,17 @@ Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
 
 **Highlights:**
 
-- Built Universal API in Python as standardized wrapper across internal services
-- Developed patches and debugging solutions to stabilize large-scale SUSE Manager environment
-- Created web applications and CLI tools for automation and self-service workflows
-- Led troubleshooting and root cause analysis for complex infrastructure issues
-- Implemented configuration management and deployment automation using Ansible and Python
-- Provided 24/7 on-call support and emergency response for critical systems
+- Technical lead of the operations team
+- Stabilized a crashing SUSE Manager for 1000+ systems by tracing errors
+  through Java and Salt and proposing patches. SUSE fixed them upstream
+- Built a Python API that consolidated CMDB data from several sources and
+  turned multi-step SUSE Manager workflows into single calls
+- Built a server provisioning workflow that replaced email: grew from
+  scripts to SharePoint workflows to an in-house web app driving Jenkins
+- Moved storage decommissioning from L3 to 24/7 L1 with an Ansible tool
+  that prepared offline, delete and restore commands per server
+- 24/7 on-call and last escalation contact, for example traced crashing
+  SAP databases to an undocumented NFS lock on NetApp
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster, SnapManager) |
 Networking: Cisco (UCS, Nexus, Catalyst, MDS, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
