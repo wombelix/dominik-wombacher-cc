@@ -159,7 +159,7 @@ Nov 2025 - Feb 2026 | Remote | Permanent | Enterprise Linux & Cloud Native Solut
   contributed it upstream to the harvester-ui-extension project
 
 **Technologies:** Kubernetes: RKE2, K3s, Rancher | SUSE: Security (NeuVector),
-Virtualization (Harvester), SLES | Tools: OpenTofu, Terraform, Helm |
+Virtualization (Harvester), SLES | Tools: OpenTofu/Terraform, Helm |
 Languages: TypeScript, Vue.js | Cloud: IONOS
 
 Sr. Partner Solutions Architect | Amazon Web Services (AWS)
@@ -183,7 +183,7 @@ Oct 2022 - Oct 2025 | Remote | Permanent | Cloud Computing
 **Technologies:** AWS: EC2, EBS, EFS, ALB, NLB, EKS, ECS, ROSA, CloudFormation, Lambda, API Gateway,
 IAM, Route 53, VPC, Neuron, CDK, SDK | Kubernetes: OpenShift, K3s, RKE2, Rancher |
 SUSE: Security (NeuVector), Manager/Uyuni, SLES 12/15 | Linux: RHEL 7-10, openSUSE |
-Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScript, Bash
+Tools: GitLab, Ansible/AWX, OpenTofu/Terraform | Languages: Go, Python, TypeScript, Bash
 
 .. raw:: pdf
 
