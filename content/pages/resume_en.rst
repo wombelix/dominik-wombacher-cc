@@ -41,9 +41,9 @@ problems** and keep going until I find a solution.
 
 **I know cloud from the vendor side and from hands-on work.** At
 **AWS** I was **Sr. Partner Solutions Architect** for SUSE and Red Hat. I ran
-architecture reviews and workshops for customers and partners. I build
+**architecture reviews and workshops** for customers and partners. I build
 with IaC, Kubernetes, Go and Python. At SUSE I built an
-HA Rancher reference architecture on IONOS Cloud with
+HA Rancher **reference architecture** on IONOS Cloud with
 OpenTofu/Terraform. I'm the original author of a **Kubernetes
 operator** for AWS AI chips on OpenShift.
 
@@ -56,13 +56,14 @@ the quality of such workflows with **LLM evaluations**.
 **I lead teams and take ownership.** At NTT I led **~15 engineers** in
 Germany and Czech Republic. I owned **1000+ systems**, the datacenter stack
 in two locations and its budget. I moved the team toward automation and grew
-its skills to bring externally bought services in-house, saving **€500k+ per year**.
+its skills to bring externally bought services in-house, **saving a mid
+six-figure sum per year**.
 At Hetzner Cloud I proposed and built a modernized fork of an end-of-life
 application my team relies on.
 
 **I believe in open source and in sharing knowledge.** I gave **10+ talks**
 at conferences like SUSECON and Red Hat Summit Connect and in webinars.
-I create reusable workshops, demos and blog posts. I'm the original
+I create reusable **workshops, demos and blog posts**. I'm the original
 author of two AWS Labs projects and packaged AWS tools for Fedora and EPEL.
 I contribute upstream and maintained Fedora's former git forge for almost
 three years. Links to my work and talks follow later in the resume.
@@ -201,7 +202,7 @@ Aug 2020 - Sep 2022 | Remote | Permanent | IT Outsourcing
   storage, compute and 1000+ Linux and ~200 Windows systems
 - Technical and customer-facing escalation contact for critical incidents
 - Brought storage, backup and OS patching in-house through training, runbooks
-  and automation. Saved €500k+ per year without new hires and lowered
+  and automation. Saved a mid six-figure sum per year without new hires and lowered
   response times
 - Built automation in Python, Ansible and Java, for example a daily Control-M
   report for the customer that had taken over 30 min by hand every time
