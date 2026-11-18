@@ -36,7 +36,8 @@ Summary
 
 **I'm a Solutions Architect and engineer focused on cloud and AI, with
 20+ years of experience in IT.** I design and build solutions, working
-directly with customers and engineering teams.
+directly with customers and engineering teams. I dive deep into hard
+problems and keep going until I find a solution.
 
 **I know cloud from the vendor side and from hands-on work.** At
 **AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
@@ -64,8 +65,7 @@ at conferences like SUSECON and Red Hat Summit Connect and in webinars.
 I create reusable workshops, demos and blog posts. I'm the original
 author of two AWS Labs projects and packaged AWS tools for Fedora and EPEL.
 I contribute upstream and maintained Fedora's former git forge for almost
-three years. Selected open source work, talks and blog posts with links
-follow later in the resume.
+three years. Links to my work and talks follow later in the resume.
 
 Key Skills
 ==========
