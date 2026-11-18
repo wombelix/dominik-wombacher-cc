@@ -192,16 +192,20 @@ Tools: GitLab, Ansible/AWX, Terraform/OpenTofu | Languages: Go, Python, TypeScri
 Principal Engineer & Head of Infrastructure Operations | NTT Germany AG & Co. KG
 --------------------------------------------------------------------------------
 
-Aug 2020 - Sep 2022 | Remote | Permanent | Business Unit: MAN | Network & IT Services
+Aug 2020 - Sep 2022 | Remote | Permanent | IT Outsourcing
 
 **Highlights:**
 
 - Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
-- Built automation solutions in Python, Ansible, and Java for provisioning and reporting
-- Drove engineering culture shift toward automation and mentored engineers on best practices
-- Collaborated with global delivery units on process optimization and standardization
-- Lowered costs and response times by upskilling the team to insource externally bought services
-- Owned 1000+ Linux systems, the datacenter infrastructure in two locations and its budget. Escalation contact for critical incidents
+- Owned the datacenter stack in two locations and its budget: network,
+  storage, compute and 1000+ Linux and ~200 Windows systems
+- Escalation contact for critical incidents
+- Brought storage, backup and OS patching in-house through training, runbooks
+  and automation. Saved €500k+ per year without new hires and lowered
+  response times
+- Built automation in Python, Ansible and Java, for example a daily Control-M
+  report for the customer that had taken 30 min by hand
+- Worked with global delivery units to standardize processes
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster) |
 Networking: Cisco (UCS, Nexus, ASR, ASA), F5 Big-IP LTM, BGP/HSRP/LACP/IPSec |
@@ -209,12 +213,12 @@ Linux: SLES 12/15, RHEL 7/8, Oracle Linux 7/8, openSUSE |
 Management: SUSE Manager/Uyuni, Red Hat Satellite, AWX, Ansible |
 DevOps: Gitea, Jenkins, Docker, Kubernetes | Monitoring: Observium, Grafana |
 Security: CyberArk, Cisco ISE | SAP: HANA TDI |
-Languages: Python, Bash
+Languages: Python, Java, Bash
 
 Lead Engineer Operations | NTT Germany AG & Co. KG (formerly Dimension Data)
 ----------------------------------------------------------------------------
 
-Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | Business Unit: MAN | Network & IT Services
+Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
 
 **Highlights:**
 
