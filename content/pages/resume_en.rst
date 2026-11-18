@@ -36,15 +36,15 @@ Summary
 
 **I'm a Solutions Architect and engineer focused on cloud and AI, with
 20+ years of experience in IT.** I design and build solutions, working
-directly with customers and engineering teams. I dive deep into hard
-problems and keep going until I find a solution.
+directly with customers and engineering teams. I dive deep into **hard
+problems** and keep going until I find a solution.
 
 **I know cloud from the vendor side and from hands-on work.** At
-**AWS** I was Sr. Partner Solutions Architect for SUSE and Red Hat. I ran
+**AWS** I was **Sr. Partner Solutions Architect** for SUSE and Red Hat. I ran
 architecture reviews and workshops for customers and partners. I build
-with IaC, Kubernetes, **Go** and **Python**. At SUSE I built an
+with IaC, Kubernetes, Go and Python. At SUSE I built an
 HA Rancher reference architecture on IONOS Cloud with
-**OpenTofu/Terraform**. I'm the original author of a **Kubernetes
+OpenTofu/Terraform. I'm the original author of a **Kubernetes
 operator** for AWS AI chips on OpenShift.
 
 **AI has been part of my daily work for over two years.** I build workflows
