@@ -37,15 +37,14 @@ Summary
 **I'm a Solutions Architect and engineer focused on cloud and AI, with
 20+ years of experience in IT.** I design and build solutions, working
 directly with customers and engineering teams. I dive deep into **hard
-problems** and keep going until I find a solution.
+problems** and keep going until I solve them.
 
 **I know cloud from the vendor side and from hands-on work.** At
 **AWS** I was **Sr. Partner Solutions Architect** for SUSE and Red Hat. I ran
-**architecture reviews and workshops** for customers and partners. I build
-with IaC, Kubernetes, Go and Python. At SUSE I built an
-HA Rancher **reference architecture** on IONOS Cloud with
-OpenTofu/Terraform. I'm the original author of a **Kubernetes
-operator** for AWS AI chips on OpenShift.
+**architecture reviews and workshops** for customers and partners. I'm the
+original author of a **Kubernetes operator** for AWS AI chips on OpenShift.
+At SUSE I built an HA Rancher **reference architecture** on IONOS Cloud
+with OpenTofu/Terraform. I build with IaC, Kubernetes, Go and Python.
 
 **AI has been part of my daily work for over two years.** I build workflows
 around **AI coding agents** with project rules, skills and separate agents
@@ -54,7 +53,7 @@ for tests and implementation. At Hetzner Cloud I built
 the quality of such workflows with **LLM evaluations**.
 
 **I lead teams and take ownership.** At NTT I led **~15 engineers** in
-Germany and Czech Republic. I owned **1000+ systems**, the datacenter stack
+Germany and the Czech Republic. I owned **1000+ systems**, the datacenter stack
 in two locations and its budget. I moved the team toward automation and grew
 its skills to bring externally bought services in-house, **saving a mid
 six-figure sum per year**.
@@ -197,7 +196,7 @@ Aug 2020 - Sep 2022 | Remote | Permanent | IT Outsourcing
 
 **Highlights:**
 
-- Led ~15 engineers in Germany and Czech Republic, 5 direct L2/L3 and 10 dotted-line L1
+- Led ~15 engineers in Germany and the Czech Republic, 5 direct L2/L3 and 10 dotted-line L1
 - Owned the datacenter stack in two locations and its budget including network,
   storage, compute and 1000+ Linux and ~200 Windows systems
 - Technical and customer-facing escalation contact for critical incidents
