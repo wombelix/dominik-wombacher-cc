@@ -196,15 +196,15 @@ Aug 2020 - Sep 2022 | Remote | Permanent | IT Outsourcing
 
 **Highlights:**
 
-- Led ~15 engineers in Germany and Czech Republic: 5 direct L2/L3, 10 dotted-line L1
-- Owned the datacenter stack in two locations and its budget: network,
+- Led ~15 engineers in Germany and Czech Republic, 5 direct L2/L3 and 10 dotted-line L1
+- Owned the datacenter stack in two locations and its budget including network,
   storage, compute and 1000+ Linux and ~200 Windows systems
-- Escalation contact for critical incidents
+- Technical and customer-facing escalation contact for critical incidents
 - Brought storage, backup and OS patching in-house through training, runbooks
   and automation. Saved €500k+ per year without new hires and lowered
   response times
 - Built automation in Python, Ansible and Java, for example a daily Control-M
-  report for the customer that had taken 30 min by hand
+  report for the customer that had taken over 30 min by hand every time
 - Worked with global delivery units to standardize processes
 
 **Technologies:** Virtualization: VMware vSphere | Storage: NetApp (ONTAP 9 - FAS/AFF/Metro Cluster) |
@@ -223,11 +223,11 @@ Mar 2019 - Jul 2020 | Bad Homburg, Hybrid | Permanent | IT Outsourcing
 **Highlights:**
 
 - Stabilized a crashing SUSE Manager for 1000+ systems by tracing errors
-  through Java and Salt and proposing patches. SUSE fixed them upstream
+  through Java and Python components and proposing patches. SUSE fixed them upstream
 - Built a Python API that consolidated CMDB data from several sources and
   turned multi-step SUSE Manager workflows into single calls
-- Built a server provisioning workflow that replaced email: grew from
-  scripts to SharePoint workflows to an in-house web app driving Jenkins
+- Built a server provisioning workflow that replaced email. It grew from
+  scripts to SharePoint workflows to an in-house web app orchestrating tasks and automation
 - Moved storage decommissioning from L3 to 24/7 L1 with an Ansible tool,
   saving L3 engineers hours per cancelled server
 - On-call and last escalation contact, for example traced crashing
