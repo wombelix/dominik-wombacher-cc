@@ -115,20 +115,6 @@ PDF_STRIP_METADATA = True
 PDF_STYLE_PATH = "styles"
 PDF_STYLE = "pdf"
 PDF_DATE_FORMAT = "%Y-%m-%d"
-PDF_HEADER = "###Title###"
-PDF_FOOTER = """
-.. class:: footer-table
-
-.. list-table::
-   :widths: 50 50
-
-   * - .. class:: footer-left
-
-       Last updated: ###Updated###
-     - .. class:: footer-right
-
-       Page ###Page### of ###Total###
-"""
 
 # https://bernhard.scheirle.de/posts/2016/August/17/pelican-improved-display-of-translations/
 language_lookup = {

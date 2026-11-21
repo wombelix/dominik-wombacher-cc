@@ -12,11 +12,43 @@ pageSetup:
 pageTemplates:
   # No header on the first page, a document switches with PageBreak laterPages
   firstPage:
+    defaultHeader: |
+      .. class:: header
+
+      ###Title###
+    defaultFooter: |
+      .. class:: footer-table
+
+      .. list-table::
+         :widths: 50 50
+
+         * - .. class:: footer-left
+
+             Last updated: |pdf_updated|
+           - .. class:: footer-right
+
+             Page ###Page### of ###Total###
     frames:
     - [0%, 0%, 100%, 100%]
     showFooter: true
     showHeader: false
   laterPages:
+    defaultHeader: |
+      .. class:: header
+
+      ###Title###
+    defaultFooter: |
+      .. class:: footer-table
+
+      .. list-table::
+         :widths: 50 50
+
+         * - .. class:: footer-left
+
+             Last updated: |pdf_updated|
+           - .. class:: footer-right
+
+             Page ###Page### of ###Total###
     frames:
     - [0%, 0%, 100%, 100%]
     showFooter: true
