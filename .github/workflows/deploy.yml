@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
 
@@ -36,7 +36,7 @@ jobs:
           sudo apt-get install -y pkg-config libcairo2-dev python3-dev
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.x'
 
@@ -49,9 +49,9 @@ jobs:
         run: pelican ./content -o ./output -d -s ./publishconf.py
 
       - name: Load secrets from SSM
-        uses: wombelix/build-helper-scripts/.github/actions/load-ssm-secrets@main
+        uses: wombelix/build-helper-scripts/.github/actions/load-ssm-secrets@6374cc7e05ddc4781d993c3bb0fb84b40030c76f # v0.1.0
 
       - name: Deploy to SFTP target
-        uses: wombelix/build-helper-scripts/.github/actions/sftp-deploy@main
+        uses: wombelix/build-helper-scripts/.github/actions/sftp-deploy@6374cc7e05ddc4781d993c3bb0fb84b40030c76f # v0.1.0
         with:
           source: ./output
